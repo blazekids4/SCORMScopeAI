@@ -1,0 +1,9 @@
+azure-identity
+azure-search-documents
+azure-ai-documentintelligence
+video-indexer
+azure-cognitiveservices-speech
+azure-storage-blob
+openai
+numpy
+bs4
