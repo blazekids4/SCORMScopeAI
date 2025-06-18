@@ -7,3 +7,12 @@ azure-storage-blob
 openai
 numpy
 bs4
+azure-core
+python-dotenv
+requests
+fastapi
+uvicorn
+semantic-kernel
+pydantic
+typing-extensions
+gunicorn

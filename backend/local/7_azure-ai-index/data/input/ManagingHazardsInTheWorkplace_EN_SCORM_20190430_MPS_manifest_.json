@@ -1,0 +1,3350 @@
+{
+  "packageId": "ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS",
+  "files": [
+    {
+      "path": "a001index.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_completion_page2_pass.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page10_energy.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page11_putintopractice3_hazardmechs.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page12_humanfactors.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page13_physicalhazards.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page14_putintopractice4_physicalhazmechs.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page15a_putintopractice5a_spothaz.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page15b_putintopractice5b_spothaz.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page15c_putintopractice5c_spothaz.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page16a_controls_scenarios.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page16_controls.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page17_putintopractice6_controls.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page18_sif.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page19_definingsif.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page1_intro.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page20_putintopractice7_sif.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page21_whattodoaboutsif.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page2_whatisahazard.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page3_componentsofahazard.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page4_putintopractice1_components.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page5a_putintopractice2_components_question.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page5_putintopractice2_components_intro.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page6_howweinteractwithhazards.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page7_hazardgroups.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page8_biologicalhazards.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_page9_chemicalhazards.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_hazard_awareness_titlepage.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_investigation_page1_intro.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_investigation_page2a_nearmissreporting.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_investigation_page2_nearmisses.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_investigation_page3_investigation.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_investigation_titlepage.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_linkedpages_controls_judy_q3.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_linkedpages_controls_ken_q4.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_linkedpages_controls_sam_q2.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_linkedpages_controls_steve_q1.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_linkedpages_popup_toc.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_linkedpages_resize_popup.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_operational_excellence_page1_intro.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_operational_excellence_page2_formulaforleadingperformance.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_operational_excellence_page3_operationaldiscipline.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_operational_excellence_page4_fivebehaviours.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_operational_excellence_page5_putintopractice9_fivebehaviours.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_operational_excellence_titlepage.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_prevention_page1_intro.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_prevention_page2_toolsforprevention.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_prevention_page3_putintopractice8_prejobhaz.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_prevention_page4_wheredoyoufitin.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_prevention_titlepage.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_response_page1_intro.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_response_page2_communication.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_response_page3_immediateandcorrectiveactions.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_response_titlepage.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_reviewquiz_q1.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_reviewquiz_q2.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_reviewquiz_q3.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_reviewquiz_q4.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_reviewquiz_q5.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_review_quiz_page1_intro.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_welcome_page1_title.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_welcome_page2_navinstructions.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_welcome_page4_courseoutline.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_welcome_page5a_av.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_welcome_page5_learningobjectives.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_welcome_page6_whoisresponsibleforwhs.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "a001_welcome_page7_hazardmanagementsystem.html",
+      "extension": "html",
+      "category": "text"
+    },
+    {
+      "path": "adlcp_rootv1p2.xsd",
+      "extension": "xsd",
+      "category": "other"
+    },
+    {
+      "path": "apiwrapper11.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "dialog.css",
+      "extension": "css",
+      "category": "text"
+    },
+    {
+      "path": "enc.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "es6-promise-2.0.0.min.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "hammer.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "imscp_rootv1p1p2.xsd",
+      "extension": "xsd",
+      "category": "other"
+    },
+    {
+      "path": "imsmanifest.xml",
+      "extension": "xml",
+      "category": "text"
+    },
+    {
+      "path": "imsmd_rootv1p2p1.xsd",
+      "extension": "xsd",
+      "category": "other"
+    },
+    {
+      "path": "ims_xml.xsd",
+      "extension": "xsd",
+      "category": "other"
+    },
+    {
+      "path": "jquery-1.10.2.min.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "ManagingHazardsintheWorkplace.xml",
+      "extension": "xml",
+      "category": "text"
+    },
+    {
+      "path": "mediaelement-and-player.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "scofunctions.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "thumbnail.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "trivantis-button.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-cookie.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-dialog.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-drag.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-image.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-inline.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-match.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-media.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-opautils.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-pageplayer.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-pagetracking.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-player.css",
+      "extension": "css",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-results.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-strings.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-text.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-timedate.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-titlemgr.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis-trans.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "trivantis.css",
+      "extension": "css",
+      "category": "text"
+    },
+    {
+      "path": "trivantis.js",
+      "extension": "js",
+      "category": "text"
+    },
+    {
+      "path": "_tobj16787.txt",
+      "extension": "txt",
+      "category": "text"
+    },
+    {
+      "path": "dtd/IMS_METADATAv1p1.dtd",
+      "extension": "dtd",
+      "category": "other"
+    },
+    {
+      "path": "dtd/scormcsf(1.1).dtd",
+      "extension": "dtd",
+      "category": "other"
+    },
+    {
+      "path": "images/back_.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button19646.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button19646_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button19646_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button19646_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button2455.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button2455_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button2455_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button2455_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button27610.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button27610_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button27610_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button27610_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button28809.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button28809_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button28809_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button28809_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button28997.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button28997_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button28997_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button28997_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button28999.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button28999_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button28999_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button28999_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button29024.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button29024_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button29024_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button29024_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button30521.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button30521_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button30521_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button30521_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button30525.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button30525_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button30525_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button30525_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31284.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31284_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31284_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31284_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31367.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31367_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31367_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31367_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31454.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31454_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31454_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31454_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31541.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31541_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31541_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button31541_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button32059.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button32059_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button32059_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button32059_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button32063.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button32063_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button32063_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button32063_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33226.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33226_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33226_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33226_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33227.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33227_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33227_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33227_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33290.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33290_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33290_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33290_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33291.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33291_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33291_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33291_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33589.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33589_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33589_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33589_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33593.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33593_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33593_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button33593_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34506.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34506_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34506_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34506_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34508.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34508_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34508_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34508_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34510.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34510_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34510_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34510_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34512.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34512_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34512_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34512_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34745.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34745_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34745_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34745_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34799.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34799_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34799_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34799_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34893.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34893_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34893_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34893_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34944.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34944_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34944_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34944_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34989.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34989_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34989_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button34989_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35739.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35739_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35739_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35739_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35743.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35743_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35743_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35743_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35745.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35745_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35745_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35745_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35747.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35747_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35747_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35747_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35749.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35749_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35749_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button35749_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button39102.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button39102_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button39102_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button39102_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button39104.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button39104_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button39104_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button39104_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button39106.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button39106_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button39106_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button39106_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button40495.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button40495_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button40495_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button40495_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button40499.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button40499_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button40499_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button40499_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button5288.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button5288_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button5288_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button5288_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button60089.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button60089_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button60089_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button60089_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button9423.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button9423_disabled.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button9423_down.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/button9423_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/course_exit.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/course_exit_over.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/cover_blue.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-comms-1a.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-comms-1b.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-comms-2a.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-comms-2b.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-comms-3a.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-comms-3b.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-comms-image.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-comms-image2.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-comms-image3.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-od-1.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-od-2.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-od-3.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-od-4.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-od-5.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-od-image4.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-q5-1.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-q5-2.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-q5-3.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-q5-4.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dd-q5-image.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dlg-close.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "images/dlg-resize.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "images/dlg-titlebar.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "images/draganddrop-stool.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dragimage-1.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dragimage-2.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/dragimage-3.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/energy_bar_2.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/hazardchart3png.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_10001.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_10010.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_10016.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_10017.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1006.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1010.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1010_31079.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1012.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1012_34193.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1013.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1014.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1015.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1016.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1016_34208.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1017.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1019.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1023_34242.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1024.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1025_34257.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1026.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1027.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1028_34343.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1029.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1030.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1031.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1031_34355.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1034_34379.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1035.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1036_34400.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1038_34412.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1041.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_1046.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_11.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_11006.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_11007.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_11008.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_11_30217.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_12001.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_12001_31848.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_12002.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_12003.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_12005.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_13006.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_13008.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_13009.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_13013.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_13014.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_13015.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_14.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_14002.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_14003.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_14_36116.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_15001.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_15004.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_16001.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_17.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_17004.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2002.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2005.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2005_28680.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2007_28852.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2009.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2010.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2011.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2012.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2013.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2013_34476.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2014.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2014_34699.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2015.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2015_34779.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2016.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2017_34970.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2018_34973.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2020_35843.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2021_36124.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2022.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2024.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2027.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2028.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2030.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2031.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2032.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2033.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2035.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2038.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2040.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2046.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2047.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2048.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2049.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2051.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2053.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2055.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2057.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2060.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_2064.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3001_28855.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3003.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3006.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3006_31085.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3009.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3010_33345.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3011.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3012.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3013_33698.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3014_33825.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3017.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3018.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3019.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3020.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3021.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3022.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3025.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3027.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3029.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3031.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3032.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3033.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3034.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3035.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3037.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3039.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3040.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3048.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3050.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3051.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3052.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3054.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3055.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3056.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3059.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3062.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3064.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3069.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3079.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3081.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3082.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3083.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3084.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3092.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_3095.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4006_31094.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4008.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4009.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4012_33351.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4015.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4016.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4017.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4018.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4019.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4029.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4030.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4031.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4033.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4037.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4038.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4039.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4043.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4044.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_4046.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5008.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5009.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5010.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5012.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5014.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5015_22355.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5016.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5018.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5019.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5020.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5028.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5032.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5033.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5036.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_5037.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6001.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6003.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6005.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6008.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6009.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6011.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6012.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6017.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6025.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6027.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6028.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6029.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6031.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6032.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6034.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6035.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6036.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6038.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6039.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6040.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_6_28881.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/image_7.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_7001.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_7002.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_7004.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_7007.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_7019.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_7020.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_8.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_8001.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_8007.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_8008.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_8018.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_8020.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_8022.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_8023.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_8024.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_9.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_9007.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/image_9008.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/menubtn.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/mike_armscrossedsquare_smile-wo.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/moreinfo.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/next_.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/o_0000ff.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "images/ph-dd-0.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/ph-dd-1.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/ph-dd-2.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/ph-dd-3.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/ph-dd-4.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/ph-dd-5.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/ph-dd-6.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/ph-dd-7.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/popup-blue-closebutton.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/popup-darkblue-noclose.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/popup_yellow_big.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/redarrow-next.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/reviewquiz-ss.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/se_mb_sig_3c_pos.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/shape29276.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape29318.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape29388.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape29856.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape31344.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape31426.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape31513.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape31600.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape32486.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape32552.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape32579.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape33239.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape34688.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape34691.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape34694.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape40805.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape40821.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape41026.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape41029.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape41071.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape41097.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape41100.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape41103.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape54511.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape56197.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape56294.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape56323.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/shape56385.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/spotthehazard-2.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/square_blue_down002.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "images/square_blue_norm002.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "images/square_blue_over002.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "images/square_green_down002.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "images/square_green_norm002.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "images/square_green_over002.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "images/square_red_down002.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "images/square_red_norm002.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "images/square_red_over002.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "images/suncor-lectora-template_footer_blank.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text29911CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text29912CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text29931CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text29932CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text29961CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30022CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30023CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30024CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30046CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30048CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30240CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30241CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30242CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30304CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30305CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30306CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30372CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30374CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30376CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30378CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text30380CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text33266CircleBulletFont7.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text33267CircleBulletFont7.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text33268CircleBulletFont7.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text33269CircleBulletFont7.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text33308CircleBulletFont5.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text33308CircleBulletFont7.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/text33783CircleBulletFont6.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/transbtn.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "images/transparentbackground.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "images/vw-fotolia_37913138.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/vw-fotolia_45151221s.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "images/vw-fotolia_49485238s.jpg",
+      "extension": "jpg",
+      "category": "image"
+    },
+    {
+      "path": "media/1.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/10.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/11a.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/12_copy.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/13.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/14-1.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/15.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/18.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/18a.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/18a.mp3.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/18b.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/20a.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/20b.flv.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/21.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/22.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/23.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/24.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/27.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/28.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/2a.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/30.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/31.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/32.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/33.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/34-1.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/34-1bb.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/35.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/36.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/37.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/3a.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/5a.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/6_copy.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/8.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/9a.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/blank.mp4",
+      "extension": "mp4",
+      "category": "video"
+    },
+    {
+      "path": "media/components-stool.mp4",
+      "extension": "mp4",
+      "category": "video"
+    },
+    {
+      "path": "media/congrats.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/immediatecorrectiveactions.mp4",
+      "extension": "mp4",
+      "category": "video"
+    },
+    {
+      "path": "media/interactions.mp4",
+      "extension": "mp4",
+      "category": "video"
+    },
+    {
+      "path": "media/oeformula.mp4",
+      "extension": "mp4",
+      "category": "video"
+    },
+    {
+      "path": "media/player.swf",
+      "extension": "swf",
+      "category": "other"
+    },
+    {
+      "path": "media/redo19.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/responsibility.mp4",
+      "extension": "mp4",
+      "category": "video"
+    },
+    {
+      "path": "media/sound-dean.mp3",
+      "extension": "mp3",
+      "category": "audio"
+    },
+    {
+      "path": "media/tools.mp4",
+      "extension": "mp4",
+      "category": "video"
+    },
+    {
+      "path": "MediaPlayer/bigplay.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "MediaPlayer/control-default.png",
+      "extension": "png",
+      "category": "image"
+    },
+    {
+      "path": "MediaPlayer/flashmediaelement.swf",
+      "extension": "swf",
+      "category": "other"
+    },
+    {
+      "path": "MediaPlayer/loading.gif",
+      "extension": "gif",
+      "category": "image"
+    },
+    {
+      "path": "MediaPlayer/silverlightmediaelement.xap",
+      "extension": "xap",
+      "category": "other"
+    },
+    {
+      "path": "MediaPlayer/trivantis-skin-overrides.css",
+      "extension": "css",
+      "category": "text"
+    }
+  ]
+}

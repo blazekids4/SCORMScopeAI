@@ -1,0 +1,475 @@
+{
+  "metadata": {
+    "generatedAt": "2025-06-18T16:33:48.402842Z",
+    "outputPrefix": "scorm-output",
+    "totalPackages": 30,
+    "totalFiles": 7309,
+    "totalSize": 6016371334,
+    "totalSizeMB": 5737.66
+  },
+  "statistics": {
+    "fileCategories": {
+      "text": 1471,
+      "image": 3567,
+      "audio": 799,
+      "video": 87,
+      "pdf": 39,
+      "other": 1346
+    },
+    "topFileTypes": [
+      {
+        "extension": "png",
+        "count": 2630
+      },
+      {
+        "extension": "js",
+        "count": 1016
+      },
+      {
+        "extension": "jpg",
+        "count": 851
+      },
+      {
+        "extension": "mp3",
+        "count": 799
+      },
+      {
+        "extension": "swf",
+        "count": 503
+      },
+      {
+        "extension": "xsd",
+        "count": 408
+      },
+      {
+        "extension": "html",
+        "count": 223
+      },
+      {
+        "extension": "bmp",
+        "count": 156
+      },
+      {
+        "extension": "css",
+        "count": 113
+      },
+      {
+        "extension": "xml",
+        "count": 87
+      }
+    ],
+    "averagePackageSize": 200545711.13,
+    "averageFilesPerPackage": 243.63
+  },
+  "packages": [
+    {
+      "packageId": "AandDPolicyOverview-Employees-EN-SCORM-20240506",
+      "manifestPath": "scorm-output/AandDPolicyOverview-Employees-EN-SCORM-20240506/AandDPolicyOverview-Employees-EN-SCORM-20240506_manifest.json",
+      "fileCount": 345,
+      "totalSize": 54074997,
+      "fileCategories": {
+        "other": 39,
+        "text": 59,
+        "image": 185,
+        "audio": 55,
+        "pdf": 7
+      },
+      "processedAt": "2025-06-18T16:33:46.595826Z"
+    },
+    {
+      "packageId": "AsbestosAwarenes_7157",
+      "manifestPath": "scorm-output/AsbestosAwarenes_7157/AsbestosAwarenes_7157_manifest.json",
+      "fileCount": 181,
+      "totalSize": 23197639,
+      "fileCategories": {
+        "other": 9,
+        "audio": 1,
+        "pdf": 5,
+        "text": 69,
+        "image": 96,
+        "video": 1
+      },
+      "processedAt": "2025-06-18T16:33:48.132478Z"
+    },
+    {
+      "packageId": "Blackline_G7c_Awareness_EN_SCORM_20220304",
+      "manifestPath": "scorm-output/Blackline_G7c_Awareness_EN_SCORM_20220304/Blackline_G7c_Awareness_EN_SCORM_20220304_manifest.json",
+      "fileCount": 196,
+      "totalSize": 257269125,
+      "fileCategories": {
+        "other": 8,
+        "text": 83,
+        "image": 97,
+        "audio": 3,
+        "pdf": 1,
+        "video": 4
+      },
+      "processedAt": "2025-06-18T16:33:48.136847Z"
+    },
+    {
+      "packageId": "CCR_AsbestosAwar_4884",
+      "manifestPath": "scorm-output/CCR_AsbestosAwar_4884/CCR_AsbestosAwar_4884_manifest.json",
+      "fileCount": 117,
+      "totalSize": 8582836,
+      "fileCategories": {
+        "other": 7,
+        "text": 48,
+        "image": 62
+      },
+      "processedAt": "2025-06-18T16:33:48.330655Z"
+    },
+    {
+      "packageId": "IncidentInvestig_7004",
+      "manifestPath": "scorm-output/IncidentInvestig_7004/IncidentInvestig_7004_manifest.json",
+      "fileCount": 187,
+      "totalSize": 87035159,
+      "fileCategories": {
+        "other": 7,
+        "text": 49,
+        "image": 88,
+        "audio": 39,
+        "video": 4
+      },
+      "processedAt": "2025-06-18T16:33:48.323627Z"
+    },
+    {
+      "packageId": "IncidentInvestig_7046",
+      "manifestPath": "scorm-output/IncidentInvestig_7046/IncidentInvestig_7046_manifest.json",
+      "fileCount": 253,
+      "totalSize": 53489371,
+      "fileCategories": {
+        "other": 7,
+        "text": 66,
+        "image": 130,
+        "audio": 45,
+        "video": 5
+      },
+      "processedAt": "2025-06-18T16:33:48.399852Z"
+    },
+    {
+      "packageId": "IncidentInvestig_7182",
+      "manifestPath": "scorm-output/IncidentInvestig_7182/IncidentInvestig_7182_manifest.json",
+      "fileCount": 284,
+      "totalSize": 33132106,
+      "fileCategories": {
+        "other": 7,
+        "text": 68,
+        "image": 160,
+        "audio": 47,
+        "pdf": 1,
+        "video": 1
+      },
+      "processedAt": "2025-06-18T16:33:48.362568Z"
+    },
+    {
+      "packageId": "IncidentInvestig_8511",
+      "manifestPath": "scorm-output/IncidentInvestig_8511/IncidentInvestig_8511_manifest.json",
+      "fileCount": 275,
+      "totalSize": 119039060,
+      "fileCategories": {
+        "other": 7,
+        "text": 74,
+        "image": 128,
+        "audio": 59,
+        "pdf": 1,
+        "video": 6
+      },
+      "processedAt": "2025-06-18T16:33:48.180606Z"
+    },
+    {
+      "packageId": "IncidentInvestig_8533",
+      "manifestPath": "scorm-output/IncidentInvestig_8533/IncidentInvestig_8533_manifest.json",
+      "fileCount": 220,
+      "totalSize": 115485181,
+      "fileCategories": {
+        "other": 7,
+        "text": 66,
+        "image": 89,
+        "audio": 47,
+        "pdf": 5,
+        "video": 6
+      },
+      "processedAt": "2025-06-18T16:33:46.705951Z"
+    },
+    {
+      "packageId": "IncidentInvestig_8540",
+      "manifestPath": "scorm-output/IncidentInvestig_8540/IncidentInvestig_8540_manifest.json",
+      "fileCount": 264,
+      "totalSize": 45084729,
+      "fileCategories": {
+        "other": 7,
+        "text": 57,
+        "image": 140,
+        "audio": 50,
+        "pdf": 8,
+        "video": 2
+      },
+      "processedAt": "2025-06-18T16:33:46.781659Z"
+    },
+    {
+      "packageId": "Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11",
+      "manifestPath": "scorm-output/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11_manifest.json",
+      "fileCount": 119,
+      "totalSize": 21485499,
+      "fileCategories": {
+        "other": 23,
+        "text": 34,
+        "image": 58,
+        "pdf": 4
+      },
+      "processedAt": "2025-06-18T16:33:46.894105Z"
+    },
+    {
+      "packageId": "Intro_to_HOP_EN_SCORM_20230214",
+      "manifestPath": "scorm-output/Intro_to_HOP_EN_SCORM_20230214/Intro_to_HOP_EN_SCORM_20230214_manifest.json",
+      "fileCount": 87,
+      "totalSize": 365516685,
+      "fileCategories": {
+        "other": 39,
+        "text": 30,
+        "image": 16,
+        "pdf": 1,
+        "video": 1
+      },
+      "processedAt": "2025-06-18T16:33:46.970762Z"
+    },
+    {
+      "packageId": "Intro_to_HOP_FR_SCORM_20230331",
+      "manifestPath": "scorm-output/Intro_to_HOP_FR_SCORM_20230331/Intro_to_HOP_FR_SCORM_20230331_manifest.json",
+      "fileCount": 90,
+      "totalSize": 323773178,
+      "fileCategories": {
+        "other": 39,
+        "text": 31,
+        "image": 18,
+        "pdf": 1,
+        "video": 1
+      },
+      "processedAt": "2025-06-18T16:33:47.081020Z"
+    },
+    {
+      "packageId": "Journey to Zero_EN_SOURCE_20150506",
+      "manifestPath": "scorm-output/Journey to Zero_EN_SOURCE_20150506/Journey to Zero_EN_SOURCE_20150506_manifest.json",
+      "fileCount": 214,
+      "totalSize": 447238480,
+      "fileCategories": {
+        "other": 135,
+        "text": 46,
+        "image": 33
+      },
+      "processedAt": "2025-06-18T16:33:47.168501Z"
+    },
+    {
+      "packageId": "Journey to Zero_EN_SOURCE_20150506_FRA",
+      "manifestPath": "scorm-output/Journey to Zero_EN_SOURCE_20150506_FRA/Journey to Zero_EN_SOURCE_20150506_FRA_manifest.json",
+      "fileCount": 8,
+      "totalSize": 187019844,
+      "fileCategories": {
+        "other": 8
+      },
+      "processedAt": "2025-06-18T16:33:47.252829Z"
+    },
+    {
+      "packageId": "ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS",
+      "manifestPath": "scorm-output/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS_manifest.json",
+      "fileCount": 669,
+      "totalSize": 67403806,
+      "fileCategories": {
+        "text": 99,
+        "other": 9,
+        "image": 517,
+        "audio": 37,
+        "video": 7
+      },
+      "processedAt": "2025-06-18T16:33:47.326702Z"
+    },
+    {
+      "packageId": "ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS",
+      "manifestPath": "scorm-output/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS_manifest.json",
+      "fileCount": 1086,
+      "totalSize": 185108728,
+      "fileCategories": {
+        "text": 2,
+        "other": 204,
+        "image": 816,
+        "audio": 54,
+        "video": 10
+      },
+      "processedAt": "2025-06-18T16:33:47.406109Z"
+    },
+    {
+      "packageId": "OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513",
+      "manifestPath": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513_manifest.json",
+      "fileCount": 378,
+      "totalSize": 92595010,
+      "fileCategories": {
+        "other": 6,
+        "text": 74,
+        "image": 177,
+        "audio": 118,
+        "video": 3
+      },
+      "processedAt": "2025-06-18T16:33:47.488523Z"
+    },
+    {
+      "packageId": "OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513",
+      "manifestPath": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513_manifest.json",
+      "fileCount": 871,
+      "totalSize": 102113182,
+      "fileCategories": {
+        "other": 469,
+        "text": 97,
+        "image": 184,
+        "audio": 118,
+        "video": 3
+      },
+      "processedAt": "2025-06-18T16:33:47.566722Z"
+    },
+    {
+      "packageId": "PowerBI_Creators_EN_SOURCE_20210130",
+      "manifestPath": "scorm-output/PowerBI_Creators_EN_SOURCE_20210130/PowerBI_Creators_EN_SOURCE_20210130_manifest.json",
+      "fileCount": 27,
+      "totalSize": 605645119,
+      "fileCategories": {
+        "video": 12,
+        "other": 15
+      },
+      "processedAt": "2025-06-18T16:33:47.671701Z"
+    },
+    {
+      "packageId": "STORiskManagementStandard-SCORM-EN-20241210",
+      "manifestPath": "scorm-output/STORiskManagementStandard-SCORM-EN-20241210/STORiskManagementStandard-SCORM-EN-20241210_manifest.json",
+      "fileCount": 106,
+      "totalSize": 18407627,
+      "fileCategories": {
+        "other": 39,
+        "text": 38,
+        "image": 29
+      },
+      "processedAt": "2025-06-18T16:33:47.779903Z"
+    },
+    {
+      "packageId": "Spill_Prevention_EN_SCORM_20190225_SCORM2004_4",
+      "manifestPath": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_manifest.json",
+      "fileCount": 214,
+      "totalSize": 82845057,
+      "fileCategories": {
+        "other": 39,
+        "text": 55,
+        "image": 95,
+        "audio": 19,
+        "pdf": 2,
+        "video": 4
+      },
+      "processedAt": "2025-06-18T16:33:47.874199Z"
+    },
+    {
+      "packageId": "Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output",
+      "manifestPath": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_manifest.json",
+      "fileCount": 214,
+      "totalSize": 82912544,
+      "fileCategories": {
+        "other": 39,
+        "text": 55,
+        "image": 95,
+        "audio": 19,
+        "pdf": 2,
+        "video": 4
+      },
+      "processedAt": "2025-06-18T16:33:47.955767Z"
+    },
+    {
+      "packageId": "SuncorIncidentIn_6986",
+      "manifestPath": "scorm-output/SuncorIncidentIn_6986/SuncorIncidentIn_6986_manifest.json",
+      "fileCount": 218,
+      "totalSize": 26288216,
+      "fileCategories": {
+        "other": 7,
+        "text": 53,
+        "image": 124,
+        "audio": 32,
+        "video": 2
+      },
+      "processedAt": "2025-06-18T16:33:48.035954Z"
+    },
+    {
+      "packageId": "Suncor_AOSBC_2024_EN_SCORM_20231030",
+      "manifestPath": "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030/Suncor_AOSBC_2024_EN_SCORM_20231030_manifest.json",
+      "fileCount": 218,
+      "totalSize": 64045824,
+      "fileCategories": {
+        "other": 39,
+        "text": 54,
+        "image": 93,
+        "audio": 28,
+        "video": 4
+      },
+      "processedAt": "2025-06-18T16:33:48.146395Z"
+    },
+    {
+      "packageId": "Suncor_ASOBC_2024_SourceFiles_01022024",
+      "manifestPath": "scorm-output/Suncor_ASOBC_2024_SourceFiles_01022024/Suncor_ASOBC_2024_SourceFiles_01022024_manifest.json",
+      "fileCount": 8,
+      "totalSize": 2415681482,
+      "fileCategories": {
+        "video": 2,
+        "other": 6
+      },
+      "processedAt": "2025-06-18T16:33:48.211273Z"
+    },
+    {
+      "packageId": "Suncor_ASoBC2024_FR_SCORM_20231205",
+      "manifestPath": "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205/Suncor_ASoBC2024_FR_SCORM_20231205_manifest.json",
+      "fileCount": 211,
+      "totalSize": 70395126,
+      "fileCategories": {
+        "other": 39,
+        "text": 50,
+        "image": 92,
+        "audio": 26,
+        "video": 4
+      },
+      "processedAt": "2025-06-18T16:33:48.219801Z"
+    },
+    {
+      "packageId": "Terra_Nova_Noise_Awareness_EN_SCORM_20220715",
+      "manifestPath": "scorm-output/Terra_Nova_Noise_Awareness_EN_SCORM_20220715/Terra_Nova_Noise_Awareness_EN_SCORM_20220715_manifest.json",
+      "fileCount": 56,
+      "totalSize": 11753551,
+      "fileCategories": {
+        "other": 7,
+        "text": 36,
+        "image": 12,
+        "pdf": 1
+      },
+      "processedAt": "2025-06-18T16:33:48.217794Z"
+    },
+    {
+      "packageId": "UOMR_Overview_EN_SCORM_20231114",
+      "manifestPath": "scorm-output/UOMR_Overview_EN_SCORM_20231114/UOMR_Overview_EN_SCORM_20231114_manifest.json",
+      "fileCount": 78,
+      "totalSize": 6961430,
+      "fileCategories": {
+        "other": 39,
+        "text": 34,
+        "image": 5
+      },
+      "processedAt": "2025-06-18T16:33:48.254772Z"
+    },
+    {
+      "packageId": "evacuation_awareness_suncor_tower_EN_SCORM_20250129",
+      "manifestPath": "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129/evacuation_awareness_suncor_tower_EN_SCORM_20250129_manifest.json",
+      "fileCount": 115,
+      "totalSize": 42790743,
+      "fileCategories": {
+        "other": 40,
+        "text": 44,
+        "image": 28,
+        "audio": 2,
+        "video": 1
+      },
+      "processedAt": "2025-06-18T16:33:48.280490Z"
+    }
+  ],
+  "errors": []
+}
