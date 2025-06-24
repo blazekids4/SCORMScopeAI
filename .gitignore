@@ -8,6 +8,10 @@ venv/
 ENV/
 env/
 
+#cache
+**/indexing_checkpoints/
+
+
 # Environment variables
 .env
 
