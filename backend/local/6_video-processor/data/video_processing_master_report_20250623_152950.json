@@ -1,0 +1,94 @@
+{
+  "job_type": "video_processing_batch",
+  "timestamp": "2025-06-23T15:29:50.451220Z",
+  "packages_processed": 36,
+  "total_processed": 36,
+  "total_skipped": 51,
+  "total_failed": 0,
+  "force_reprocess": false,
+  "individual_reports": [
+    "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513_video_processing_report_20250623_150403.json",
+    "scorm-output/PowerBI_Creators_EN_SOURCE_20210130/PowerBI_Creators_EN_SOURCE_20210130_video_processing_report_20250623_150959.json",
+    "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_video_processing_report_20250623_151211.json",
+    "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_video_processing_report_20250623_151421.json",
+    "scorm-output/SuncorIncidentIn_6986/SuncorIncidentIn_6986_video_processing_report_20250623_151557.json",
+    "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030/Suncor_AOSBC_2024_EN_SCORM_20231030_video_processing_report_20250623_152018.json",
+    "scorm-output/Suncor_ASOBC_2024_SourceFiles_01022024/Suncor_ASOBC_2024_SourceFiles_01022024_video_processing_report_20250623_152257.json",
+    "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205/Suncor_ASoBC2024_FR_SCORM_20231205_video_processing_report_20250623_152741.json",
+    "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129/evacuation_awareness_suncor_tower_EN_SCORM_20250129_video_processing_report_20250623_152949.json"
+  ],
+  "unified_insights": [
+    {
+      "package": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513",
+      "unified_insights": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513_all_video_insights.json",
+      "summary_insights": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513_video_insights_summary.json",
+      "transcripts": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513_video_transcripts.json",
+      "new_processed": 3,
+      "previously_processed": 0
+    },
+    {
+      "package": "scorm-output/PowerBI_Creators_EN_SOURCE_20210130",
+      "unified_insights": "scorm-output/PowerBI_Creators_EN_SOURCE_20210130/PowerBI_Creators_EN_SOURCE_20210130_all_video_insights.json",
+      "summary_insights": "scorm-output/PowerBI_Creators_EN_SOURCE_20210130/PowerBI_Creators_EN_SOURCE_20210130_video_insights_summary.json",
+      "transcripts": "scorm-output/PowerBI_Creators_EN_SOURCE_20210130/PowerBI_Creators_EN_SOURCE_20210130_video_transcripts.json",
+      "new_processed": 12,
+      "previously_processed": 0
+    },
+    {
+      "package": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4",
+      "unified_insights": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_all_video_insights.json",
+      "summary_insights": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_video_insights_summary.json",
+      "transcripts": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_video_transcripts.json",
+      "new_processed": 4,
+      "previously_processed": 0
+    },
+    {
+      "package": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output",
+      "unified_insights": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_all_video_insights.json",
+      "summary_insights": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_video_insights_summary.json",
+      "transcripts": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_video_transcripts.json",
+      "new_processed": 4,
+      "previously_processed": 0
+    },
+    {
+      "package": "scorm-output/SuncorIncidentIn_6986",
+      "unified_insights": "scorm-output/SuncorIncidentIn_6986/SuncorIncidentIn_6986_all_video_insights.json",
+      "summary_insights": "scorm-output/SuncorIncidentIn_6986/SuncorIncidentIn_6986_video_insights_summary.json",
+      "transcripts": "scorm-output/SuncorIncidentIn_6986/SuncorIncidentIn_6986_video_transcripts.json",
+      "new_processed": 2,
+      "previously_processed": 0
+    },
+    {
+      "package": "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030",
+      "unified_insights": "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030/Suncor_AOSBC_2024_EN_SCORM_20231030_all_video_insights.json",
+      "summary_insights": "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030/Suncor_AOSBC_2024_EN_SCORM_20231030_video_insights_summary.json",
+      "transcripts": "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030/Suncor_AOSBC_2024_EN_SCORM_20231030_video_transcripts.json",
+      "new_processed": 4,
+      "previously_processed": 0
+    },
+    {
+      "package": "scorm-output/Suncor_ASOBC_2024_SourceFiles_01022024",
+      "unified_insights": "scorm-output/Suncor_ASOBC_2024_SourceFiles_01022024/Suncor_ASOBC_2024_SourceFiles_01022024_all_video_insights.json",
+      "summary_insights": "scorm-output/Suncor_ASOBC_2024_SourceFiles_01022024/Suncor_ASOBC_2024_SourceFiles_01022024_video_insights_summary.json",
+      "transcripts": "scorm-output/Suncor_ASOBC_2024_SourceFiles_01022024/Suncor_ASOBC_2024_SourceFiles_01022024_video_transcripts.json",
+      "new_processed": 2,
+      "previously_processed": 0
+    },
+    {
+      "package": "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205",
+      "unified_insights": "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205/Suncor_ASoBC2024_FR_SCORM_20231205_all_video_insights.json",
+      "summary_insights": "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205/Suncor_ASoBC2024_FR_SCORM_20231205_video_insights_summary.json",
+      "transcripts": "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205/Suncor_ASoBC2024_FR_SCORM_20231205_video_transcripts.json",
+      "new_processed": 4,
+      "previously_processed": 0
+    },
+    {
+      "package": "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129",
+      "unified_insights": "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129/evacuation_awareness_suncor_tower_EN_SCORM_20250129_all_video_insights.json",
+      "summary_insights": "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129/evacuation_awareness_suncor_tower_EN_SCORM_20250129_video_insights_summary.json",
+      "transcripts": "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129/evacuation_awareness_suncor_tower_EN_SCORM_20250129_video_transcripts.json",
+      "new_processed": 1,
+      "previously_processed": 0
+    }
+  ]
+}

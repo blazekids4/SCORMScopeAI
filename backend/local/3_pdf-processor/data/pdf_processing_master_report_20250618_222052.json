@@ -1,0 +1,83 @@
+{
+  "job_type": "pdf_processing_batch",
+  "timestamp": "2025-06-18T22:20:52.814091Z",
+  "packages_processed": 33,
+  "total_processed": 34,
+  "total_failed": 0,
+  "individual_reports": [
+    "scorm-output/AandDPolicyOverview-Employees-EN-SCORM-20240506/AandDPolicyOverview-Employees-EN-SCORM-20240506_pdf_processing_report_20250618_221939.json",
+    "scorm-output/Blackline_G7c_Awareness_EN_SCORM_20220304/Blackline_G7c_Awareness_EN_SCORM_20220304_pdf_processing_report_20250618_221945.json",
+    "scorm-output/IncidentInvestig_7182/IncidentInvestig_7182_pdf_processing_report_20250618_221948.json",
+    "scorm-output/IncidentInvestig_8511/IncidentInvestig_8511_pdf_processing_report_20250618_221952.json",
+    "scorm-output/IncidentInvestig_8533/IncidentInvestig_8533_pdf_processing_report_20250618_221959.json",
+    "scorm-output/IncidentInvestig_8540/IncidentInvestig_8540_pdf_processing_report_20250618_222012.json",
+    "scorm-output/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11_pdf_processing_report_20250618_222021.json",
+    "scorm-output/Intro_to_HOP_EN_SCORM_20230214/Intro_to_HOP_EN_SCORM_20230214_pdf_processing_report_20250618_222027.json",
+    "scorm-output/Intro_to_HOP_FR_SCORM_20230331/Intro_to_HOP_FR_SCORM_20230331_pdf_processing_report_20250618_222032.json",
+    "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_pdf_processing_report_20250618_222043.json",
+    "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_pdf_processing_report_20250618_222046.json",
+    "scorm-output/Terra_Nova_Noise_Awareness_EN_SCORM_20220715/Terra_Nova_Noise_Awareness_EN_SCORM_20220715_pdf_processing_report_20250618_222052.json"
+  ],
+  "unified_extracts": [
+    {
+      "package": "scorm-output/AandDPolicyOverview-Employees-EN-SCORM-20240506",
+      "unified_extract": "scorm-output/AandDPolicyOverview-Employees-EN-SCORM-20240506/AandDPolicyOverview-Employees-EN-SCORM-20240506_all_pdf_extracts.json",
+      "text_extract": "scorm-output/AandDPolicyOverview-Employees-EN-SCORM-20240506/AandDPolicyOverview-Employees-EN-SCORM-20240506_all_pdf_text.json"
+    },
+    {
+      "package": "scorm-output/Blackline_G7c_Awareness_EN_SCORM_20220304",
+      "unified_extract": "scorm-output/Blackline_G7c_Awareness_EN_SCORM_20220304/Blackline_G7c_Awareness_EN_SCORM_20220304_all_pdf_extracts.json",
+      "text_extract": "scorm-output/Blackline_G7c_Awareness_EN_SCORM_20220304/Blackline_G7c_Awareness_EN_SCORM_20220304_all_pdf_text.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_7182",
+      "unified_extract": "scorm-output/IncidentInvestig_7182/IncidentInvestig_7182_all_pdf_extracts.json",
+      "text_extract": "scorm-output/IncidentInvestig_7182/IncidentInvestig_7182_all_pdf_text.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_8511",
+      "unified_extract": "scorm-output/IncidentInvestig_8511/IncidentInvestig_8511_all_pdf_extracts.json",
+      "text_extract": "scorm-output/IncidentInvestig_8511/IncidentInvestig_8511_all_pdf_text.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_8533",
+      "unified_extract": "scorm-output/IncidentInvestig_8533/IncidentInvestig_8533_all_pdf_extracts.json",
+      "text_extract": "scorm-output/IncidentInvestig_8533/IncidentInvestig_8533_all_pdf_text.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_8540",
+      "unified_extract": "scorm-output/IncidentInvestig_8540/IncidentInvestig_8540_all_pdf_extracts.json",
+      "text_extract": "scorm-output/IncidentInvestig_8540/IncidentInvestig_8540_all_pdf_text.json"
+    },
+    {
+      "package": "scorm-output/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11",
+      "unified_extract": "scorm-output/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11_all_pdf_extracts.json",
+      "text_extract": "scorm-output/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11_all_pdf_text.json"
+    },
+    {
+      "package": "scorm-output/Intro_to_HOP_EN_SCORM_20230214",
+      "unified_extract": "scorm-output/Intro_to_HOP_EN_SCORM_20230214/Intro_to_HOP_EN_SCORM_20230214_all_pdf_extracts.json",
+      "text_extract": "scorm-output/Intro_to_HOP_EN_SCORM_20230214/Intro_to_HOP_EN_SCORM_20230214_all_pdf_text.json"
+    },
+    {
+      "package": "scorm-output/Intro_to_HOP_FR_SCORM_20230331",
+      "unified_extract": "scorm-output/Intro_to_HOP_FR_SCORM_20230331/Intro_to_HOP_FR_SCORM_20230331_all_pdf_extracts.json",
+      "text_extract": "scorm-output/Intro_to_HOP_FR_SCORM_20230331/Intro_to_HOP_FR_SCORM_20230331_all_pdf_text.json"
+    },
+    {
+      "package": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4",
+      "unified_extract": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_all_pdf_extracts.json",
+      "text_extract": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_all_pdf_text.json"
+    },
+    {
+      "package": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output",
+      "unified_extract": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_all_pdf_extracts.json",
+      "text_extract": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_all_pdf_text.json"
+    },
+    {
+      "package": "scorm-output/Terra_Nova_Noise_Awareness_EN_SCORM_20220715",
+      "unified_extract": "scorm-output/Terra_Nova_Noise_Awareness_EN_SCORM_20220715/Terra_Nova_Noise_Awareness_EN_SCORM_20220715_all_pdf_extracts.json",
+      "text_extract": "scorm-output/Terra_Nova_Noise_Awareness_EN_SCORM_20220715/Terra_Nova_Noise_Awareness_EN_SCORM_20220715_all_pdf_text.json"
+    }
+  ]
+}

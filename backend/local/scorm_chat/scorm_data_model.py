@@ -10,23 +10,23 @@ from semantic_kernel.data import (
 
 @vectorstoremodel
 class ScormExtractSampleClass(BaseModel):
-    # key field in your index
-    chunk_id: Annotated[str, VectorStoreRecordKeyField]
-    # optional parent
-    parent_id: Annotated[str | None, VectorStoreRecordDataField()] = None
-    # the text content to search over
-    chunk: Annotated[
+    # key field in your index - matches actual index schema
+    id: Annotated[str, VectorStoreRecordKeyField]
+    # optional parent - matches actual index field name (camelCase)
+    packageId: Annotated[str | None, VectorStoreRecordDataField()] = None
+    # the text content to search over - matches actual index field name
+    content: Annotated[
         str,
         VectorStoreRecordDataField(is_full_text_searchable=True),
     ]
-    # optional title
-    title: Annotated[str | None, VectorStoreRecordDataField()] = None
-    # your vector field must match "text_vector"
-    text_vector: Annotated[
+    # optional title - matches actual index field name (camelCase)
+    packageTitle: Annotated[str | None, VectorStoreRecordDataField()] = None
+    # your vector field must match the actual vector field name in the index
+    contentVector: Annotated[
         list[float] | None,
         VectorStoreRecordVectorField(
             dimensions=1536,
-            vector_name="text_vector",
-            vector_search_profile="rag-suncor-scorm-azureOpenAi-text-profile",
+            vector_name="contentVector",
+            vector_search_profile="vector-profile",
         ),
     ] = None

@@ -1,0 +1,158 @@
+{
+  "job_type": "image_processing_batch",
+  "timestamp": "2025-06-19T21:46:10.940998Z",
+  "packages_processed": 30,
+  "total_processed": 3177,
+  "total_failed": 16,
+  "individual_reports": [
+    "scorm-output/AandDPolicyOverview-Employees-EN-SCORM-20240506/AandDPolicyOverview-Employees-EN-SCORM-20240506_image_processing_report_20250619_200808.json",
+    "scorm-output/AsbestosAwarenes_7157/AsbestosAwarenes_7157_image_processing_report_20250619_200819.json",
+    "scorm-output/Blackline_G7c_Awareness_EN_SCORM_20220304/Blackline_G7c_Awareness_EN_SCORM_20220304_image_processing_report_20250619_200833.json",
+    "scorm-output/CCR_AsbestosAwar_4884/CCR_AsbestosAwar_4884_image_processing_report_20250619_201017.json",
+    "scorm-output/IncidentInvestig_7004/IncidentInvestig_7004_image_processing_report_20250619_201133.json",
+    "scorm-output/IncidentInvestig_7046/IncidentInvestig_7046_image_processing_report_20250619_201350.json",
+    "scorm-output/IncidentInvestig_7182/IncidentInvestig_7182_image_processing_report_20250619_201616.json",
+    "scorm-output/IncidentInvestig_8511/IncidentInvestig_8511_image_processing_report_20250619_202837.json",
+    "scorm-output/IncidentInvestig_8533/IncidentInvestig_8533_image_processing_report_20250619_202952.json",
+    "scorm-output/IncidentInvestig_8540/IncidentInvestig_8540_image_processing_report_20250619_203141.json",
+    "scorm-output/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11_image_processing_report_20250619_204246.json",
+    "scorm-output/Intro_to_HOP_EN_SCORM_20230214/Intro_to_HOP_EN_SCORM_20230214_image_processing_report_20250619_204315.json",
+    "scorm-output/Intro_to_HOP_FR_SCORM_20230331/Intro_to_HOP_FR_SCORM_20230331_image_processing_report_20250619_204341.json",
+    "scorm-output/Journey to Zero_EN_SOURCE_20150506/Journey to Zero_EN_SOURCE_20150506_image_processing_report_20250619_204417.json",
+    "scorm-output/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS_image_processing_report_20250619_205002.json",
+    "scorm-output/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS_image_processing_report_20250619_210857.json",
+    "scorm-output/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513_image_processing_report_20250619_211108.json",
+    "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513_image_processing_report_20250619_211356.json",
+    "scorm-output/STORiskManagementStandard-SCORM-EN-20241210/STORiskManagementStandard-SCORM-EN-20241210_image_processing_report_20250619_211911.json",
+    "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_image_processing_report_20250619_212058.json",
+    "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_image_processing_report_20250619_212903.json",
+    "scorm-output/SuncorIncidentIn_6986/SuncorIncidentIn_6986_image_processing_report_20250619_213100.json",
+    "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030/Suncor_AOSBC_2024_EN_SCORM_20231030_image_processing_report_20250619_213254.json",
+    "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205/Suncor_ASoBC2024_FR_SCORM_20231205_image_processing_report_20250619_213504.json",
+    "scorm-output/Terra_Nova_Noise_Awareness_EN_SCORM_20220715/Terra_Nova_Noise_Awareness_EN_SCORM_20220715_image_processing_report_20250619_213521.json",
+    "scorm-output/UOMR_Overview_EN_SCORM_20231114/UOMR_Overview_EN_SCORM_20231114_image_processing_report_20250619_213532.json",
+    "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129/evacuation_awareness_suncor_tower_EN_SCORM_20250129_image_processing_report_20250619_214610.json"
+  ],
+  "unified_descriptions": [
+    {
+      "package": "scorm-output/CCR_AsbestosAwar_4884",
+      "unified_descriptions": "scorm-output/CCR_AsbestosAwar_4884/CCR_AsbestosAwar_4884_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/CCR_AsbestosAwar_4884/CCR_AsbestosAwar_4884_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_7004",
+      "unified_descriptions": "scorm-output/IncidentInvestig_7004/IncidentInvestig_7004_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/IncidentInvestig_7004/IncidentInvestig_7004_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_7046",
+      "unified_descriptions": "scorm-output/IncidentInvestig_7046/IncidentInvestig_7046_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/IncidentInvestig_7046/IncidentInvestig_7046_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_7182",
+      "unified_descriptions": "scorm-output/IncidentInvestig_7182/IncidentInvestig_7182_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/IncidentInvestig_7182/IncidentInvestig_7182_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_8511",
+      "unified_descriptions": "scorm-output/IncidentInvestig_8511/IncidentInvestig_8511_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/IncidentInvestig_8511/IncidentInvestig_8511_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_8533",
+      "unified_descriptions": "scorm-output/IncidentInvestig_8533/IncidentInvestig_8533_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/IncidentInvestig_8533/IncidentInvestig_8533_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_8540",
+      "unified_descriptions": "scorm-output/IncidentInvestig_8540/IncidentInvestig_8540_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/IncidentInvestig_8540/IncidentInvestig_8540_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11",
+      "unified_descriptions": "scorm-output/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11/Intro_to_Base_Plant_Tailings_SCORM_EN_2024.10.11_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/Intro_to_HOP_EN_SCORM_20230214",
+      "unified_descriptions": "scorm-output/Intro_to_HOP_EN_SCORM_20230214/Intro_to_HOP_EN_SCORM_20230214_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/Intro_to_HOP_EN_SCORM_20230214/Intro_to_HOP_EN_SCORM_20230214_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/Intro_to_HOP_FR_SCORM_20230331",
+      "unified_descriptions": "scorm-output/Intro_to_HOP_FR_SCORM_20230331/Intro_to_HOP_FR_SCORM_20230331_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/Intro_to_HOP_FR_SCORM_20230331/Intro_to_HOP_FR_SCORM_20230331_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/Journey to Zero_EN_SOURCE_20150506",
+      "unified_descriptions": "scorm-output/Journey to Zero_EN_SOURCE_20150506/Journey to Zero_EN_SOURCE_20150506_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/Journey to Zero_EN_SOURCE_20150506/Journey to Zero_EN_SOURCE_20150506_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS",
+      "unified_descriptions": "scorm-output/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS",
+      "unified_descriptions": "scorm-output/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513",
+      "unified_descriptions": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513",
+      "unified_descriptions": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/STORiskManagementStandard-SCORM-EN-20241210",
+      "unified_descriptions": "scorm-output/STORiskManagementStandard-SCORM-EN-20241210/STORiskManagementStandard-SCORM-EN-20241210_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/STORiskManagementStandard-SCORM-EN-20241210/STORiskManagementStandard-SCORM-EN-20241210_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4",
+      "unified_descriptions": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output",
+      "unified_descriptions": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/SuncorIncidentIn_6986",
+      "unified_descriptions": "scorm-output/SuncorIncidentIn_6986/SuncorIncidentIn_6986_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/SuncorIncidentIn_6986/SuncorIncidentIn_6986_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030",
+      "unified_descriptions": "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030/Suncor_AOSBC_2024_EN_SCORM_20231030_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030/Suncor_AOSBC_2024_EN_SCORM_20231030_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205",
+      "unified_descriptions": "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205/Suncor_ASoBC2024_FR_SCORM_20231205_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205/Suncor_ASoBC2024_FR_SCORM_20231205_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/Terra_Nova_Noise_Awareness_EN_SCORM_20220715",
+      "unified_descriptions": "scorm-output/Terra_Nova_Noise_Awareness_EN_SCORM_20220715/Terra_Nova_Noise_Awareness_EN_SCORM_20220715_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/Terra_Nova_Noise_Awareness_EN_SCORM_20220715/Terra_Nova_Noise_Awareness_EN_SCORM_20220715_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/UOMR_Overview_EN_SCORM_20231114",
+      "unified_descriptions": "scorm-output/UOMR_Overview_EN_SCORM_20231114/UOMR_Overview_EN_SCORM_20231114_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/UOMR_Overview_EN_SCORM_20231114/UOMR_Overview_EN_SCORM_20231114_image_descriptions_summary.json"
+    },
+    {
+      "package": "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129",
+      "unified_descriptions": "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129/evacuation_awareness_suncor_tower_EN_SCORM_20250129_all_image_descriptions.json",
+      "summary_descriptions": "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129/evacuation_awareness_suncor_tower_EN_SCORM_20250129_image_descriptions_summary.json"
+    }
+  ]
+}

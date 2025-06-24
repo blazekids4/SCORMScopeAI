@@ -1,0 +1,144 @@
+{
+  "job_type": "audio_processing_batch",
+  "timestamp": "2025-06-19T22:03:12.797687Z",
+  "packages_processed": 30,
+  "total_processed": 798,
+  "total_failed": 0,
+  "individual_reports": [
+    "scorm-output/AandDPolicyOverview-Employees-EN-SCORM-20240506/AandDPolicyOverview-Employees-EN-SCORM-20240506_audio_processing_report_20250619_193629.json",
+    "scorm-output/AsbestosAwarenes_7157/AsbestosAwarenes_7157_audio_processing_report_20250619_193635.json",
+    "scorm-output/Blackline_G7c_Awareness_EN_SCORM_20220304/Blackline_G7c_Awareness_EN_SCORM_20220304_audio_processing_report_20250619_193650.json",
+    "scorm-output/IncidentInvestig_7004/IncidentInvestig_7004_audio_processing_report_20250619_194740.json",
+    "scorm-output/IncidentInvestig_7046/IncidentInvestig_7046_audio_processing_report_20250619_195938.json",
+    "scorm-output/IncidentInvestig_7182/IncidentInvestig_7182_audio_processing_report_20250619_201030.json",
+    "scorm-output/IncidentInvestig_8511/IncidentInvestig_8511_audio_processing_report_20250619_202326.json",
+    "scorm-output/IncidentInvestig_8533/IncidentInvestig_8533_audio_processing_report_20250619_203336.json",
+    "scorm-output/IncidentInvestig_8540/IncidentInvestig_8540_audio_processing_report_20250619_204516.json",
+    "scorm-output/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS_audio_processing_report_20250619_205118.json",
+    "scorm-output/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS_audio_processing_report_20250619_210038.json",
+    "scorm-output/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513_audio_processing_report_20250619_211616.json",
+    "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513_audio_processing_report_20250619_213449.json",
+    "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_audio_processing_report_20250619_214213.json",
+    "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_audio_processing_report_20250619_214932.json",
+    "scorm-output/SuncorIncidentIn_6986/SuncorIncidentIn_6986_audio_processing_report_20250619_215645.json",
+    "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030/Suncor_AOSBC_2024_EN_SCORM_20231030_audio_processing_report_20250619_215954.json",
+    "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205/Suncor_ASoBC2024_FR_SCORM_20231205_audio_processing_report_20250619_220243.json",
+    "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129/evacuation_awareness_suncor_tower_EN_SCORM_20250129_audio_processing_report_20250619_220312.json"
+  ],
+  "unified_transcriptions": [
+    {
+      "package": "scorm-output/AandDPolicyOverview-Employees-EN-SCORM-20240506",
+      "unified_transcriptions": "scorm-output/AandDPolicyOverview-Employees-EN-SCORM-20240506/AandDPolicyOverview-Employees-EN-SCORM-20240506_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/AandDPolicyOverview-Employees-EN-SCORM-20240506/AandDPolicyOverview-Employees-EN-SCORM-20240506_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/AandDPolicyOverview-Employees-EN-SCORM-20240506/AandDPolicyOverview-Employees-EN-SCORM-20240506_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/AsbestosAwarenes_7157",
+      "unified_transcriptions": "scorm-output/AsbestosAwarenes_7157/AsbestosAwarenes_7157_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/AsbestosAwarenes_7157/AsbestosAwarenes_7157_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/AsbestosAwarenes_7157/AsbestosAwarenes_7157_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/Blackline_G7c_Awareness_EN_SCORM_20220304",
+      "unified_transcriptions": "scorm-output/Blackline_G7c_Awareness_EN_SCORM_20220304/Blackline_G7c_Awareness_EN_SCORM_20220304_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/Blackline_G7c_Awareness_EN_SCORM_20220304/Blackline_G7c_Awareness_EN_SCORM_20220304_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/Blackline_G7c_Awareness_EN_SCORM_20220304/Blackline_G7c_Awareness_EN_SCORM_20220304_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_7004",
+      "unified_transcriptions": "scorm-output/IncidentInvestig_7004/IncidentInvestig_7004_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/IncidentInvestig_7004/IncidentInvestig_7004_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/IncidentInvestig_7004/IncidentInvestig_7004_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_7046",
+      "unified_transcriptions": "scorm-output/IncidentInvestig_7046/IncidentInvestig_7046_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/IncidentInvestig_7046/IncidentInvestig_7046_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/IncidentInvestig_7046/IncidentInvestig_7046_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_7182",
+      "unified_transcriptions": "scorm-output/IncidentInvestig_7182/IncidentInvestig_7182_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/IncidentInvestig_7182/IncidentInvestig_7182_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/IncidentInvestig_7182/IncidentInvestig_7182_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_8511",
+      "unified_transcriptions": "scorm-output/IncidentInvestig_8511/IncidentInvestig_8511_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/IncidentInvestig_8511/IncidentInvestig_8511_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/IncidentInvestig_8511/IncidentInvestig_8511_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_8533",
+      "unified_transcriptions": "scorm-output/IncidentInvestig_8533/IncidentInvestig_8533_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/IncidentInvestig_8533/IncidentInvestig_8533_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/IncidentInvestig_8533/IncidentInvestig_8533_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/IncidentInvestig_8540",
+      "unified_transcriptions": "scorm-output/IncidentInvestig_8540/IncidentInvestig_8540_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/IncidentInvestig_8540/IncidentInvestig_8540_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/IncidentInvestig_8540/IncidentInvestig_8540_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS",
+      "unified_transcriptions": "scorm-output/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SCORM_20190430_MPS_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS",
+      "unified_transcriptions": "scorm-output/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS/ManagingHazardsInTheWorkplace_EN_SOURCE_20190430_MPS_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513",
+      "unified_transcriptions": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513/OHS_Alberta_Legislation_Awareness_EN_OFFLINE_20190513_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513",
+      "unified_transcriptions": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513/OHS_Alberta_Legislation_Awareness_EN_SCORM_20190513_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4",
+      "unified_transcriptions": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output",
+      "unified_transcriptions": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output/Spill_Prevention_EN_SCORM_20190225_SCORM2004_4 - Storyline output_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/SuncorIncidentIn_6986",
+      "unified_transcriptions": "scorm-output/SuncorIncidentIn_6986/SuncorIncidentIn_6986_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/SuncorIncidentIn_6986/SuncorIncidentIn_6986_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/SuncorIncidentIn_6986/SuncorIncidentIn_6986_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030",
+      "unified_transcriptions": "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030/Suncor_AOSBC_2024_EN_SCORM_20231030_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030/Suncor_AOSBC_2024_EN_SCORM_20231030_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/Suncor_AOSBC_2024_EN_SCORM_20231030/Suncor_AOSBC_2024_EN_SCORM_20231030_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205",
+      "unified_transcriptions": "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205/Suncor_ASoBC2024_FR_SCORM_20231205_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205/Suncor_ASoBC2024_FR_SCORM_20231205_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/Suncor_ASoBC2024_FR_SCORM_20231205/Suncor_ASoBC2024_FR_SCORM_20231205_audio_transcriptions_text.json"
+    },
+    {
+      "package": "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129",
+      "unified_transcriptions": "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129/evacuation_awareness_suncor_tower_EN_SCORM_20250129_all_audio_transcriptions.json",
+      "summary_transcriptions": "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129/evacuation_awareness_suncor_tower_EN_SCORM_20250129_audio_transcriptions_summary.json",
+      "text_transcriptions": "scorm-output/evacuation_awareness_suncor_tower_EN_SCORM_20250129/evacuation_awareness_suncor_tower_EN_SCORM_20250129_audio_transcriptions_text.json"
+    }
+  ]
+}
