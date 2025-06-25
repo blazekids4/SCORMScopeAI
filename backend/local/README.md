@@ -1,158 +1,275 @@
-# SCORM Multi-Modal Extraction Pipeline
+# SCORM Processing Pipeline - Backend Local
 
-This repository contains scripts to automate the ingestion, extraction, normalization, and indexing of multi-modal content from SCORM ZIP packages stored in Azure Blob Storage. Outputs are normalized to JSON and tied back to the original SCORM package for downstream LLM-driven search.
+## Summary
 
----
+This backend system provides a comprehensive pipeline for processing SCORM (Sharable Content Object Reference Model) training packages stored in Azure Blob Storage. It extracts, analyzes, and indexes content from SCORM packages, making them searchable through an AI-powered search interface. The system processes various content types including text, PDFs, images, audio, and video files, enhancing them with AI-generated metadata and making them available through Azure AI Search.
 
-## Table of Contents
+## Value Proposition
 
-1. [Overview](#overview)
-2. [Prerequisites](#prerequisites)
-3. [Environment Variables](#environment-variables)
-4. [Installation](#installation)
-5. [Directory Structure](#directory-structure)
-6. [Usage](#usage)
-7. [How It Works](#how-it-works)
+- **Automated Content Processing**: Eliminates manual extraction and processing of SCORM training materials
+- **AI-Enhanced Search**: Provides intelligent search capabilities across hundreds of training modules
+- **Multi-Format Support**: Handles text, PDF, images, audio, and video content within SCORM packages
+- **Enterprise-Ready**: Scalable architecture designed for processing large volumes of training content
+- **HR-Friendly Interface**: Enables HR employees to easily search and find relevant training materials using natural language queries
 
-   * [1. Discover SCORM ZIPs](#1-discover-scorm-zips)
-   * [2. Unzip & List Files](#2-unzip--list-files)
-   * [3. Dispatch Processing](#3-dispatch-processing)
-   * [4. Normalize & Persist](#4-normalize--persist)
-   * [5. Next Package](#5-next-package)
-8. [Extending the Pipeline](#extending-the-pipeline)
+## Architecture Overview
 
----
+```
+SCORM Packages (Azure Blob) → Extraction → Processing → AI Enhancement → Indexing → Search API
+```
 
-## Overview
+The pipeline consists of several specialized processors:
 
-* **Input**: SCORM ZIP packages in Azure Blob Storage (`scorm-input` container)
-* **Output**: JSON payloads in `scorm-output` container, one per file, under `<packageId>/<filePath>.json`
-* **Processing**: HTML/XML/CSS/JS text, PDF layout, images OCR, audio speech-to-text, video transcript, plus embedding & index example
+1. **SCORM Extractor** - Unzips and organizes SCORM packages
+2. **Text Processor** - Extracts and processes HTML/XML content
+3. **PDF Processor** - Uses Azure Document Intelligence for PDF analysis
+4. **Image Processor** - Analyzes images using computer vision
+5. **Audio Processor** - Transcribes audio using Azure Speech Services
+6. **Video Processor** - Indexes videos using Azure Video Indexer
+7. **Search Indexer** - Creates searchable index in Azure AI Search
+8. **Search Agent** - Provides LLM-enhanced search interface
+
+## Azure Services Used
+
+- **Azure Blob Storage** - Primary storage for SCORM packages and processed content
+- **Azure AI Document Intelligence** - PDF text extraction and analysis
+- **Azure Computer Vision** - Image analysis and text extraction
+- **Azure Speech Services** - Audio transcription
+- **Azure Video Indexer** - Video content analysis
+- **Azure AI Search** - Vector and semantic search capabilities
+- **Azure OpenAI** - LLM for query enhancement and response synthesis
 
 ## Prerequisites
 
-* Python 3.9+ environment
-* Azure resources:
+### Environment Setup
 
-  * Storage Account (Blob Containers: `scorm-input`, `scorm-output`)
-  * Document Intelligence (Form Recognizer v3)
-  * Video Indexer account
-  * Cognitive Search service & index
-  * Speech service
-* OpenAI API key for embeddings (optional)
+1. Create a `.env` file in the backend/local directory with the following variables:
 
-## Environment Variables
+```env
+# Azure Storage
+BLOB_CONN_STR=your_blob_connection_string
+INPUT_CONTAINER=suncor
+OUTPUT_PREFIX=scorm-output
 
-Create a `.env` file at the project root (see `.env` template) with:
+# Azure AI Services
+AZURE_AI_SERVICE_ENDPOINT=https://your-ai-service.cognitiveservices.azure.com/
+AZURE_AI_SERVICE_KEY=your_ai_service_key
 
-```dotenv
-BLOB_CONN_STR=<Blob connection string>
-INPUT_CONTAINER=scorm-input
-OUTPUT_CONTAINER=scorm-output
+# Azure OpenAI
+AZURE_OPENAI_ENDPOINT=https://your-openai.openai.azure.com/
+AZURE_OPENAI_API_KEY=your_openai_key
+AZURE_OPENAI_CHAT_DEPLOYMENT=gpt-4o
+AZURE_OPENAI_EMBEDDING_DEPLOYMENT=text-embedding-ada-002
 
-DOCUMENT_INTELLIGENCE_ENDPOINT=https://<your_di_resource>.cognitiveservices.azure.com/
+# Azure Search
+AZURE_SEARCH_ENDPOINT=https://your-search.search.windows.net
+AZURE_SEARCH_KEY=your_search_key
+SEARCH_INDEX_NAME=suncor-scorm-content
 
-VI_SUBSCRIPTION_KEY=<video_indexer_subscription_key>
-VI_LOCATION=<region_or_trial>
-VI_ACCOUNT_ID=<video_indexer_account_id>
-
-SEARCH_ENDPOINT=https://<search_service>.search.windows.net
-SEARCH_INDEX=<your_index_name>
-
-SPEECH_KEY=<speech_service_key>
-SPEECH_REGION=<speech_service_region>
-
-OPENAI_API_KEY=<openai_api_key>  # for embedding/index helper
+# Azure Video Indexer (if using)
+VIDEO_INDEXER_ACCOUNT_ID=your_account_id
+VIDEO_INDEXER_API_KEY=your_api_key
+VIDEO_INDEXER_LOCATION=your_location
 ```
 
-## Installation
+### Python Environment
 
 ```bash
+# Create virtual environment
+python -m venv venv
+
+# Activate environment
+# On Windows:
+venv\Scripts\activate
+# On Linux/Mac:
+source venv/bin/activate
+
+# Install dependencies
 pip install -r requirements.txt
-# if no requirements.txt, install:
-# azure-identity azure-storage-blob azure-ai-documentintelligence azure-search-documents azure-cognitiveservices-speech video-indexer openai numpy beautifulsoup4
 ```
 
-## Directory Structure
+## How to Use
+
+### 1. Extract SCORM Packages
+
+First, extract SCORM ZIP files from Azure Blob Storage:
+
+```bash
+cd 1_extractor
+python scorm_extractor.py
+```
+
+This creates organized file structures in the `scorm-output/` directory.
+
+### 2. Process Content by Type
+
+Run each processor based on the content types in your SCORM packages:
+
+```bash
+# Process text/HTML files
+cd 2_text-processor
+python text_files_extractor.py --prefix <package_id>
+
+# Process PDF documents
+cd 3_pdf-processor
+python azure_ai_doc_intel.py --prefix <package_id>
+
+# Process images
+cd 4_image-processor
+python azure_image_extract.py --prefix <package_id>
+
+# Process audio files
+cd 5_audio-processor
+python azure_audio_extract.py --prefix <package_id>
+
+# Process videos (if applicable)
+cd 6_video-processor
+python azure_vid_indexer.py --prefix <package_id>
+```
+
+### 3. Index Content for Search
+
+After processing, index the content for Azure AI Search:
+
+```bash
+cd 7_azure-ai-index
+python scorm_indexer.py
+```
+
+### 4. Update Master Manifest
+
+Generate a master manifest of all processed content:
+
+```bash
+python update_master_manifest.py
+```
+
+### 5. Run the Search API
+
+Start the FastAPI server to enable search functionality:
+
+```bash
+# From backend/local directory
+uvicorn app:app --host 0.0.0.0 --port 8000
+```
+
+## API Usage
+
+### Search Endpoint
+
+```bash
+POST http://localhost:8000/scorm
+Content-Type: application/json
+
+{
+  "prompt": "What are the safety procedures for chemical spills?"
+}
+```
+
+### Response Format
+
+```json
+{
+  "response": "**Chemical Spill Safety Procedures:**\n\n1. **Immediate Actions:**\n   - Alert nearby personnel\n   - Evacuate the immediate area if necessary\n   - Prevent spill from spreading using spill kits\n\n**Sources Used:**\n- Safety Manual - chemical_spill_procedures.pdf\n- Training Video - emergency_response.mp4"
+}
+```
+
+## Search Features
+
+The SCORM Search Agent provides:
+
+- **Hybrid Search**: Combines keyword and semantic vector search
+- **Query Enhancement**: Uses LLM to expand queries with synonyms and related terms
+- **Content Type Filtering**: Search within specific file types (PDF, video, etc.)
+- **Source Citations**: All responses include proper source attribution
+- **Safety Highlighting**: Automatically emphasizes safety and compliance information
+
+### Advanced Search Options
+
+```python
+# Search with query enhancement
+answer = await scorm_search_agent.run_chat(prompt, enhance_query=True)
+
+# Search specific content types
+answer = await scorm_search_agent.run_chat_by_type(prompt, content_type="pdf")
+
+# Adjust result count
+answer = await scorm_search_agent.run_chat(prompt, top_k=10)
+```
+
+## File Structure
 
 ```
-|-- orchestrator.py       # Lists ZIPs, unzips, invokes dispatch_blob
-|-- scorm_processors.py   # dispatch_blob + all processor functions
-|-- .env                  # environment variable definitions
-|-- README.md             # this file
+backend/local/
+├── app.py                    # FastAPI application
+├── requirements.txt          # Python dependencies
+├── .env                      # Environment variables (create this)
+├── 1_extractor/             # SCORM package extraction
+├── 2_text-processor/        # HTML/XML text processing
+├── 3_pdf-processor/         # PDF document processing
+├── 4_image-processor/       # Image analysis
+├── 5_audio-processor/       # Audio transcription
+├── 6_video-processor/       # Video indexing
+├── 7_azure-ai-index/        # Search indexing
+├── scorm_chat/              # Search agent implementation
+└── documentation/           # Additional documentation
 ```
 
-## Usage
+## Monitoring and Logging
 
-1. Populate `.env` with your credentials and endpoints.
-2. Upload up to 5 (or more) SCORM ZIPs into the `scorm-input` blob container.
-3. Run the orchestrator:
+All components include comprehensive logging:
 
-   ```bash
-   python orchestrator.py
-   ```
+- Processing progress and statistics
+- Error details with stack traces
+- Performance metrics
+- API request/response logs
 
-4. Monitor Azure Blob `scorm-output` for JSON payloads.
+View logs in real-time during processing or check log files for debugging.
 
-## How It Works
+## Troubleshooting
 
-### 1. Discover SCORM ZIPs
+### Common Issues
 
-* `orchestrator.py` uses `BlobServiceClient` to list all blobs in `scorm-input`.
-* Filters for `.zip` files representing SCORM packages.
+1. **Authentication Errors**: Verify all Azure credentials in `.env` file
+2. **Missing Dependencies**: Run `pip install -r requirements.txt`
+3. **Processing Failures**: Check Azure service quotas and limits
+4. **Search No Results**: Ensure indexing completed successfully
+5. **API Connection Issues**: Verify firewall rules and network connectivity
 
-### 2. Unzip & List Files
+### Debug Mode
 
-* For each ZIP blob:
+Enable detailed logging:
 
-  * Download to local temp file
-  * Unzip into a temp directory
-  * Walk the extracted tree to collect all file paths
+```bash
+export SEMANTIC_KERNEL_LOG_LEVEL=DEBUG
+```
 
-### 3. Dispatch Processing
+## Performance Optimization
 
-* For each extracted file path:
+- **Parallel Processing**: Use `--max-workers` parameter to control concurrency
+- **Batch Operations**: Process multiple packages with `--all` flag
+- **Caching**: Enable checkpoint files to resume interrupted processing
+- **Resource Limits**: Monitor Azure API rate limits and adjust accordingly
 
-  * Call `dispatch_blob(package_id, blob_path)`
-  * The function inspects file extension and routes to:
+## Contributing
 
-    * `process_text_blob` (HTML, XML, CSS, JS, JSON, TXT, XSD)
-    * `process_pdf_blob` (PDF)
-    * `process_image_blob` (PNG, JPG, SVG, etc.)
-    * `process_audio_blob` (MP3, WAV, M4A via Speech-to-Text)
-    * `process_video_blob` (MP4, MOV, etc. via Video Indexer)
+When extending the pipeline:
 
-### 4. Normalize & Persist
+1. Follow the existing processor pattern
+2. Add comprehensive error handling
+3. Include progress tracking and logging
+4. Update documentation
+5. Test with various SCORM package formats
 
-* Each processor:
+## Support
 
-  * Extracts text or transcript
-  * Assembles a JSON payload:
+For issues or questions:
 
-    ```json
-    {
-      "packageId": "<zip-name>",
-      "filePath": "<relative/path/to/file>",
-      "content": "<extracted text>",
-      "metadata": {"type": "<file-type>"}
-    }
-    ```
+1. Check the [troubleshooting guide](documentation/troubleshooting.md)
+2. Review processor-specific documentation in each subdirectory
+3. Check Azure service status and quotas
+4. Review logs for detailed error information
 
-  * Uploads to `scorm-output` under `<packageId>/<filePath>.json`
+## License
 
-### 5. Next Package
-
-* Cleanup temp files/directories
-* Repeat for the next ZIP in `scorm-input`
-* All outputs maintain `packageId` linkage back to the original SCORM ZIP
-
-## Extending the Pipeline
-
-* **Batch processing**: group small text files into one function invocation
-* **Error handling**: add try/catch in dispatch and processors with retries and DLQ
-* **Indexing**: use `index_content()` helper in `scorm_processors.py` to embed+upload to Cognitive Search
-* **Monitoring**: integrate Azure Functions, Service Bus, or Durable Functions for end-to-end orchestration
-
----
-
-This pattern can be scaled to hundreds of SCORM packages or adapted to other multi-modal data lakes to make content GenAI-ready.
+This project is proprietary to Suncor. All rights reserved.

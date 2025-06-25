@@ -1,260 +1,198 @@
-# SCORM Package Extractor for Azure Blob Storage
+# SCORM Extractor
 
-This utility extracts and processes SCORM (Sharable Content Object Reference Model) packages stored in Azure Blob Storage. It downloads ZIP files, extracts their contents, analyzes file types, and uploads the extracted files back to Azure Blob Storage with proper organization.
+## Summary
 
-## Features
+The SCORM Extractor is a high-performance Python script designed to process SCORM (Sharable Content Object Reference Model) packages stored in Azure Blob Storage. It downloads, extracts, analyzes, and reorganizes SCORM ZIP packages into a structured format for further processing by downstream applications.
 
-- **Parallel Processing**: Process multiple SCORM packages concurrently using configurable worker threads
-- **Asynchronous Uploads**: Leverages async/await for efficient blob uploads
-- **Batch Operations**: Uploads files in configurable batches to optimize performance
-- **Memory Optimization**: Streams large files to reduce memory footprint
-- **Comprehensive Logging**: Detailed progress tracking and error reporting
-- **File Type Analysis**: Automatically categorizes files by type (text, image, audio, video, etc.)
-- **Manifest Generation**: Creates JSON manifests documenting package contents
+## Value Proposition
 
-## Prerequisites
+- **Automated Processing**: Eliminates manual extraction and organization of SCORM packages
+- **Scalable Architecture**: Processes multiple packages in parallel with configurable concurrency
+- **Cloud-Native**: Leverages Azure Blob Storage for seamless integration with Azure services
+- **Memory Optimized**: Uses streaming downloads and batch uploads to handle large files efficiently
+- **Comprehensive File Analysis**: Categorizes extracted files by type (text, PDF, images, audio, video)
+- **Robust Error Handling**: Includes logging and error recovery mechanisms
 
-- Python 3.7+
-- Azure Storage Account with Blob Storage
-- Azure credentials configured (see Authentication section)
-- Required Python packages (see Installation)
+## Azure Services Used
 
-## Installation
+- **Azure Blob Storage**: Primary storage service for input SCORM packages and processed output
+- **Azure Identity**: Authentication using DefaultAzureCredential for secure access
+- **Azure Storage SDK**: Both synchronous and asynchronous blob operations
 
-1. Clone the repository:
+## Architecture
 
-```bash
-git clone <repository-url>
-cd suncor/backend/local/1_extractor
-```
+The script follows a multi-stage pipeline:
 
-2. Create a virtual environment:
+1. **Discovery**: Lists all ZIP files in the input container
+2. **Download**: Streams SCORM packages from Azure Blob Storage
+3. **Extraction**: Unzips packages to temporary directories
+4. **Analysis**: Identifies and categorizes files by type and extension
+5. **Upload**: Asynchronously uploads organized content back to Azure Blob Storage
+6. **Cleanup**: Removes temporary files and directories
 
-```bash
-python -m venv venv
-# Windows
-venv\Scripts\activate
-# Linux/Mac
-source venv/bin/activate
-```
+## File Categories
 
-3. Install dependencies:
+The extractor automatically categorizes files into:
 
-```bash
-pip install -r requirements.txt
-```
+- **Text**: HTML, JS, CSS, XML, JSON, TXT
+- **PDF**: PDF documents
+- **Images**: PNG, JPG, GIF
+- **Audio**: MP3, WAV
+- **Video**: MP4, MOV
+- **Other**: Unrecognized file types
 
-Required packages:
+## How to Use
 
-```txt
-azure-storage-blob>=12.0.0
-azure-storage-blob[aio]>=12.0.0
-azure-identity>=1.0.0
-aiofiles>=0.8.0
-python-dotenv>=0.19.0
-```
+### Prerequisites
 
-## Configuration
+1. Azure Blob Storage account with appropriate containers
+2. Azure credentials configured (Service Principal, Managed Identity, or Azure CLI)
+3. Python 3.8+ environment
 
-Create a `.env` file in the same directory as the script:
+### Setup
 
-```env
-# Azure Storage Configuration
-BLOB_CONN_STR=DefaultEndpointsProtocol=https;AccountName=<your-account>;AccountKey=<your-key>;EndpointSuffix=core.windows.net
-INPUT_CONTAINER=your-container-name
+1. **Install Dependencies**:
 
-# Processing Configuration
-OUTPUT_PREFIX=scorm-output     # Prefix for output folders (default: scorm-output)
-MAX_WORKERS=4                  # Number of parallel workers (default: 4)
-BATCH_SIZE=10                  # Files per upload batch (default: 10)
-```
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-## Authentication
+2. **Configure Environment Variables**:
+   Create a `.env` file based on `.env.example`:
 
-The script supports multiple Azure authentication methods:
+   ```bash
+   # Azure Blob Storage
+   BLOB_CONN_STR=your_connection_string
+   INPUT_CONTAINER=your_input_container
+   OUTPUT_PREFIX=scorm-output
 
-1. **Connection String** (configured in .env):
+   # Performance Tuning
+   MAX_WORKERS=8
+   BATCH_SIZE=20
+   ```
 
-   - Easiest for development
-   - Set `BLOB_CONN_STR` in your .env file
+3. **Upload SCORM Packages**:
+   Place your SCORM ZIP files in the `scorm-input/` directory within your Azure Blob Storage container.
 
-2. **DefaultAzureCredential** (for production):
-   - Supports managed identities
-   - Falls back to Azure CLI, environment variables, etc.
-   - Remove connection string to use this method
+### Execution
 
-## Usage
-
-### Basic Usage
-
-Run the script to process all SCORM packages:
+**Standard Parallel Processing** (Recommended):
 
 ```bash
 python scorm_extractor.py
 ```
 
-### Input Structure
+**Alternative Batch Processing** (For memory-constrained environments):
 
-Place your SCORM packages (ZIP files) in the Azure Blob container under the `scorm-input/` prefix:
-
-```
-your-container/
-├── scorm-input/
-│   ├── course1.zip
-│   ├── course2.zip
-│   └── course3.zip
+```python
+# Modify the main block in the script:
+if __name__ == "__main__":
+    prepare_packages_batch()  # Instead of prepare_packages_parallel()
 ```
 
 ### Output Structure
 
-The script creates the following structure in your blob container:
+The script creates the following structure in Azure Blob Storage:
 
 ```
-your-container/
-├── scorm-output/
-│   ├── course1/
-│   │   ├── course1_manifest.json
+scorm-output/
+├── package1/
+│   ├── package1_manifest.json
+│   ├── extracted_files/
 │   │   ├── index.html
-│   │   ├── assets/
-│   │   └── ...
-│   ├── course2/
-│   │   ├── course2_manifest.json
-│   │   └── ...
+│   │   ├── content/
+│   │   └── assets/
+├── package2/
+│   ├── package2_manifest.json
+│   └── extracted_files/
 ```
 
-### Manifest File Format
-
-Each package gets a manifest file with metadata:
+Each manifest contains:
 
 ```json
 {
-  "packageId": "course1",
+  "packageId": "package_name",
   "files": [
     {
-      "path": "index.html",
+      "path": "relative/path/to/file.html",
       "extension": "html",
       "category": "text",
-      "size": 15234
-    },
-    {
-      "path": "assets/style.css",
-      "extension": "css",
-      "category": "text",
-      "size": 8421
+      "size": 2048
     }
   ]
 }
 ```
 
-## Performance Tuning
+## Dependencies
 
-### Worker Configuration
+### Core Python Libraries
 
-Adjust `MAX_WORKERS` based on your system and network:
+- `asyncio`: Asynchronous programming support
+- `concurrent.futures`: Parallel processing capabilities
+- `zipfile`: ZIP archive handling
+- `tempfile`: Temporary file management
+- `json`: JSON data processing
+- `typing`: Type hints support
 
-- **CPU-bound tasks**: Set to number of CPU cores
-- **I/O-bound tasks**: Can be higher (2-4x CPU cores)
-- **Azure limits**: Consider storage account throttling limits
+### Azure SDK Libraries
 
-### Batch Size
+- `azure-identity`: Azure authentication
+- `azure-storage-blob`: Blob storage operations
+- `azure-core`: Core Azure functionality
 
-Adjust `BATCH_SIZE` for upload performance:
+### Third-Party Libraries
 
-- **Larger batches** (20-50): Better for many small files
-- **Smaller batches** (5-10): Better for large files or limited memory
+- `python-dotenv`: Environment variable management
+- `aiofiles`: Asynchronous file operations
 
-### Memory Management
+### Development Dependencies
 
-For very large packages or limited memory:
+All dependencies are listed in [`requirements.txt`](../requirements.txt).
 
-- Use `prepare_packages_batch()` instead of `prepare_packages_parallel()`
-- Reduce `MAX_WORKERS`
-- Decrease `BATCH_SIZE`
+## Configuration Options
 
-## File Type Mapping
+| Variable          | Default        | Description                             |
+| ----------------- | -------------- | --------------------------------------- |
+| `BLOB_CONN_STR`   | Required       | Azure Blob Storage connection string    |
+| `INPUT_CONTAINER` | Required       | Container name for input SCORM packages |
+| `OUTPUT_PREFIX`   | `scorm-output` | Prefix for organized output structure   |
+| `MAX_WORKERS`     | `8`            | Maximum parallel processing threads     |
+| `BATCH_SIZE`      | `20`           | Files per batch for async uploads       |
 
-The script categorizes files into:
+## Performance Considerations
 
-| Category | Extensions                    |
-| -------- | ----------------------------- |
-| text     | html, js, css, xml, json, txt |
-| pdf      | pdf                           |
-| image    | png, jpg, gif                 |
-| audio    | mp3, wav                      |
-| video    | mp4, mov                      |
-| other    | (all others)                  |
+- **Memory Usage**: Streaming downloads and batch uploads minimize memory footprint
+- **Concurrency**: Adjust `MAX_WORKERS` based on your system resources
+- **Network**: Batch uploads reduce API calls and improve throughput
+- **Storage**: Temporary files are cleaned up automatically
 
 ## Error Handling
 
-- **Failed downloads**: Logged and skipped
-- **Extraction errors**: Package marked as failed
-- **Upload failures**: Individual file failures logged, processing continues
-- **Permission errors**: Logged with file path
+The script includes comprehensive error handling:
 
-## Logging
+- Permission errors during file extraction
+- Network timeouts during Azure operations
+- Corrupt or invalid ZIP files
+- Insufficient disk space
 
-The script provides detailed logging:
+All errors are logged with appropriate detail levels.
 
-- Package processing start/completion
-- Download progress
-- Extraction status
-- Upload progress
-- Error details
-- Final summary statistics
+## Monitoring and Logging
 
-## Troubleshooting
+The script provides detailed logging at INFO level:
 
-### Common Issues
+- Package discovery and counts
+- Processing progress and results
+- Upload completion status
+- Error details and stack traces
 
-1. **Authentication Errors**
+## Integration
 
-   - Verify connection string format
-   - Check Azure credentials
-   - Ensure storage account access
+This extractor is part of a larger SCORM processing pipeline that includes:
 
-2. **Memory Issues**
-
-   - Reduce `MAX_WORKERS`
-   - Use batch processing mode
-   - Process smaller packages
-
-3. **Slow Performance**
-   - Increase `MAX_WORKERS` for more parallelism
-   - Adjust `BATCH_SIZE`
-   - Check network connectivity
-   - Monitor Azure Storage throttling
-
-### Debug Mode
-
-Enable debug logging:
-
-```python
-logging.basicConfig(level=logging.DEBUG)
-```
-
-## Azure Considerations
-
-- **Storage Costs**: Monitor blob storage usage and transactions
-- **Throttling**: Azure Storage has request limits; adjust workers if hitting limits
-- **Network**: Use Azure VM in same region as storage for best performance
-- **Security**: Use managed identities in production instead of connection strings
-
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
-
-## License
-
-[Your License Here]
-
-## Support
-
-For issues or questions:
-
-- Check the troubleshooting section
-- Review Azure Storage documentation
-- Submit an issue on GitHub
+1. **Text Processing**: [`text_files_extractor.py`](../2_text-processor/text_files_extractor.py)
+2. **PDF Processing**: [`azure_ai_doc_intel.py`](../3_pdf-processor/azure_ai_doc_intel.py)
+3. **Image Processing**: [`azure_image_extract.py`](../4_image-processor/azure_image_extract.py)
+4. **Audio Processing**: [`azure_audio_extract.py`](../5_audio-processor/azure_audio_extract.py)
+5. **Video Processing**: [`azure_vid_indexer.py`](../6_video-processor/azure_vid_indexer.py)
+6. **Azure AI Indexing**: [`index_pipeline.py`](../7_azure-ai-index/index_pipeline.py)
