@@ -275,10 +275,6 @@ For support and questions:
 
 ## License
 
-Copyright © 2025 Suncor Energy Inc. All rights reserved.
-
-This software is proprietary and confidential to Suncor Energy Inc.
-
 ## Acknowledgments
 
 This platform leverages cutting-edge Azure AI services to deliver an exceptional search experience for training content. Special thanks to the HR and IT teams for their valuable input during development.
