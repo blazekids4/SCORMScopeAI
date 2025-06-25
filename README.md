@@ -80,23 +80,24 @@ The Suncor SCORM Training Search Platform is an enterprise-grade solution that t
 ```
 suncor/
 ├── backend/
-│   ├── local/                 # Local processing pipeline
-│   │   ├── 1_extractor/      # SCORM package extraction
-│   │   ├── 2_text-processor/ # HTML/XML processing
-│   │   ├── 3_pdf-processor/  # PDF analysis
-│   │   ├── 4_image-processor/# Image analysis
-│   │   ├── 5_audio-processor/# Audio transcription
-│   │   ├── 6_video-processor/# Video indexing
-│   │   ├── 7_azure-ai-index/ # Search indexing
-│   │   ├── scorm_chat/       # Search agent
-│   │   └── app.py           # FastAPI application
-│   └── azure/                # Azure deployment configs
+│   ├── 1_extractor/          # SCORM package extraction
+│   ├── 2_text-processor/     # HTML/XML processing
+│   ├── 3_pdf-processor/      # PDF analysis
+│   ├── 4_image-processor/    # Image analysis
+│   ├── 5_audio-processor/    # Audio transcription
+│   ├── 6_video-processor/    # Video indexing
+│   ├── 7_azure-ai-index/     # Search indexing
+│   ├── scorm_chat/           # Search agent
+│   ├── azure/                # Azure deployment configs
+│   ├── app.py                # FastAPI application
+│   ├── requirements.txt      # Python dependencies
+│   └── .env                  # Environment variables
 ├── frontend/
 │   ├── app/                  # Next.js app directory
 │   ├── components/           # React components
-│   ├── hooks/               # Custom React hooks
-│   └── lib/                 # Utilities
-└── docs/                    # Additional documentation
+│   ├── hooks/                # Custom React hooks
+│   └── lib/                  # Utilities
+└── docs/                     # Additional documentation
 ```
 
 ## Quick Start
@@ -121,7 +122,7 @@ cd suncor
 2. Set up Python environment:
 
 ```bash
-cd backend/local
+cd backend
 python -m venv venv
 venv\Scripts\activate  # On Windows
 pip install -r requirements.txt
@@ -152,7 +153,7 @@ cd ../7_azure-ai-index && python scorm_indexer.py
 5. Start the API server:
 
 ```bash
-cd ../..
+cd ..
 uvicorn app:app --reload
 ```
 
@@ -206,7 +207,7 @@ Both frontend and backend include Dockerfiles for containerized deployment:
 
 ```bash
 # Build backend
-cd backend/local
+cd backend
 docker build -t suncor-backend .
 
 # Build frontend
@@ -274,6 +275,10 @@ For support and questions:
 - Contact the development team
 
 ## License
+
+Copyright © 2025 Suncor Energy Inc. All rights reserved.
+
+This software is proprietary and confidential to Suncor Energy Inc.
 
 ## Acknowledgments
 

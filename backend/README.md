@@ -1,4 +1,4 @@
-# SCORM Processing Pipeline - Backend Local
+# SCORM Processing Pipeline - Backend
 
 ## Summary
 
@@ -43,7 +43,7 @@ The pipeline consists of several specialized processors:
 
 ### Environment Setup
 
-1. Create a `.env` file in the backend/local directory with the following variables:
+1. Create a `.env` file in the backend directory with the following variables:
 
 ```env
 # Azure Storage
@@ -149,7 +149,7 @@ python update_master_manifest.py
 Start the FastAPI server to enable search functionality:
 
 ```bash
-# From backend/local directory
+# From backend directory
 uvicorn app:app --host 0.0.0.0 --port 8000
 ```
 
@@ -200,7 +200,7 @@ answer = await scorm_search_agent.run_chat(prompt, top_k=10)
 ## File Structure
 
 ```
-backend/local/
+backend/
 ├── app.py                    # FastAPI application
 ├── requirements.txt          # Python dependencies
 ├── .env                      # Environment variables (create this)
@@ -212,6 +212,7 @@ backend/local/
 ├── 6_video-processor/       # Video indexing
 ├── 7_azure-ai-index/        # Search indexing
 ├── scorm_chat/              # Search agent implementation
+├── azure/                   # Azure deployment configurations
 └── documentation/           # Additional documentation
 ```
 
