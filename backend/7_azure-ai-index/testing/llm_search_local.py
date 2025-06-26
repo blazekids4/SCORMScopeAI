@@ -19,7 +19,7 @@ load_dotenv()
 # Configuration
 SEARCH_ENDPOINT = os.getenv("AZURE_SEARCH_ENDPOINT")
 SEARCH_KEY = os.getenv("AZURE_SEARCH_KEY")
-SEARCH_INDEX_NAME = os.getenv("SEARCH_INDEX_NAME", "SCORMScopeAI-scorm-content")
+SEARCH_INDEX_NAME = os.getenv("SEARCH_INDEX_NAME", "suncor-scorm-content")
 
 AZURE_OPENAI_ENDPOINT = os.getenv("AZURE_OPENAI_ENDPOINT")
 AZURE_OPENAI_API_KEY = os.getenv("AZURE_OPENAI_API_KEY")

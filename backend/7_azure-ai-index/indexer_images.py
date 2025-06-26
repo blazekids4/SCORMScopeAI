@@ -43,7 +43,7 @@ class ImageIndexer:
         self.container_name = container_name or os.getenv("INPUT_CONTAINER")
         self.search_endpoint = search_endpoint or os.getenv("AZURE_SEARCH_ENDPOINT")
         self.search_key = search_key or os.getenv("AZURE_SEARCH_KEY")
-        self.index_name = index_name or "SCORMScopeAI-scorm-content"
+        self.index_name = index_name or "suncor-scorm-content"
         self.openai_endpoint = openai_endpoint or os.getenv("AZURE_OPENAI_ENDPOINT")
         self.openai_key = openai_key or os.getenv("AZURE_OPENAI_API_KEY")
         self.embedding_model = embedding_model or os.getenv("AZURE_OPENAI_EMBEDDING_DEPLOYMENT", "text-embedding-ada-002")
@@ -460,7 +460,7 @@ def main():
     import argparse
     
     parser = argparse.ArgumentParser(description='Index image content to Azure AI Search')
-    parser.add_argument('--index-name', type=str, default="SCORMScopeAI-scorm-content",
+    parser.add_argument('--index-name', type=str, default="suncor-scorm-content",
                        help='Name of the search index')
     parser.add_argument('--verbose', action='store_true',
                        help='Enable verbose logging')

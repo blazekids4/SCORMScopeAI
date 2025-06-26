@@ -76,7 +76,7 @@ The index creator follows a sophisticated design pattern:
    # Azure AI Search
    AZURE_SEARCH_ENDPOINT=https://your-search-service.search.windows.net
    AZURE_SEARCH_KEY=your_admin_key
-   SEARCH_INDEX_NAME=SCORMScopeAI-scorm-content
+   SEARCH_INDEX_NAME=suncor-scorm-content
    ```
 
 ### Command Line Usage
@@ -111,16 +111,16 @@ python search_index.py --help
 ============================================================
 SCORM CONTENT SEARCH INDEX SETUP
 ============================================================
-📝 Index 'SCORMScopeAI-scorm-content' doesn't exist, creating new index
-Creating optimized hybrid search index: SCORMScopeAI-scorm-content
-✅ Created optimized hybrid index: SCORMScopeAI-scorm-content
+📝 Index 'suncor-scorm-content' doesn't exist, creating new index
+Creating optimized hybrid search index: suncor-scorm-content
+✅ Created optimized hybrid index: suncor-scorm-content
   - Fields: 36
   - Vector search: Enabled with text-embedding-ada-002
   - Semantic search: Enabled
   - Scoring profiles: 2
   - Collection fields: keywords, topics, tags, authors
 
-Index Statistics for 'SCORMScopeAI-scorm-content':
+Index Statistics for 'suncor-scorm-content':
   - Document Count: 0
   - Storage Size: 0 bytes
 
@@ -343,7 +343,7 @@ All dependencies are listed in [`requirements.txt`](../requirements.txt).
 | ----------------------- | ---------------------- | -------------------------------- |
 | `AZURE_SEARCH_ENDPOINT` | Required               | Azure AI Search service endpoint |
 | `AZURE_SEARCH_KEY`      | Required               | Azure AI Search admin key        |
-| `SEARCH_INDEX_NAME`     | `SCORMScopeAI-scorm-content` | Name of the search index         |
+| `SEARCH_INDEX_NAME`     | `suncor-scorm-content` | Name of the search index         |
 
 ## Advanced Features
 

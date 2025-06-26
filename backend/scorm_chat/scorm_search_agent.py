@@ -31,7 +31,7 @@ for var in (
     if not os.getenv(var):
         raise RuntimeError(f"Missing required env var: {var}")
 
-COLLECTION_NAME = "SCORMScopeAI-scorm-content"
+COLLECTION_NAME = "suncor-scorm-content"
 
 # Use the better deployment (assuming deployment 2 is better)
 chat_completion_service = AzureChatCompletion(

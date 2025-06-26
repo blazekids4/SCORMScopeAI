@@ -26,7 +26,7 @@ The `indexer_all.py` script is an orchestrator that manages and runs multiple sp
    INPUT_CONTAINER=<your-blob-container-name>
    AZURE_SEARCH_ENDPOINT=<your-search-endpoint>
    AZURE_SEARCH_KEY=<your-search-key>
-   AZURE_SEARCH_INDEX_NAME=SCORMScopeAI-scorm-content
+   AZURE_SEARCH_INDEX_NAME=suncor-scorm-content
    AZURE_OPENAI_ENDPOINT=<your-openai-endpoint>
    AZURE_OPENAI_API_KEY=<your-openai-key>
    AZURE_OPENAI_EMBEDDING_DEPLOYMENT=<your-embedding-model>
@@ -84,7 +84,7 @@ python indexer_all.py --index-name SCORMScopeAI-prod --skip image
 | Argument       | Type   | Description                                                           | Default              |
 | -------------- | ------ | --------------------------------------------------------------------- | -------------------- |
 | `--skip`       | List   | Skip specific indexer types (choices: text, pdf, image, audio, video) | None                 |
-| `--index-name` | String | Name of the Azure AI Search index                                     | SCORMScopeAI-scorm-content |
+| `--index-name` | String | Name of the Azure AI Search index                                     | suncor-scorm-content |
 
 ## Output
 
@@ -141,7 +141,7 @@ The orchestrator shows:
 ============================================================
 Description: Text content from HTML, TXT files
 Script: indexer_text.py
-🚀 Executing: python indexer_text.py --index-name SCORMScopeAI-scorm-content
+🚀 Executing: python indexer_text.py --index-name suncor-scorm-content
 ✅ Text indexer completed successfully!
 ⏱️ Duration: 45.2 seconds
 ```
