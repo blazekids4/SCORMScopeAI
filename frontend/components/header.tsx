@@ -7,7 +7,7 @@ export default function Header() {
       <div className="container mx-auto px-4 py-3 flex items-center justify-between">
         <div className="flex items-center">
           <div className="relative h-12 w-36">
-            <Image src="/suncor-logo.jpg" alt="Suncor Logo" fill className="object-contain" priority />
+            <Image src="/SCORMScopeAI-logo.jpg" alt="SCORMScopeAI Logo" fill className="object-contain" priority />
           </div>
         </div>
 {/* 

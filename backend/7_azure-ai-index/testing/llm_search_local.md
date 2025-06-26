@@ -12,7 +12,7 @@ Create a `.env` file with the following variables:
 # Azure Search Configuration
 AZURE_SEARCH_ENDPOINT=https://your-search-service.search.windows.net
 AZURE_SEARCH_KEY=your-search-admin-key
-SEARCH_INDEX_NAME=suncor-scorm-content  # Optional, defaults to this value
+SEARCH_INDEX_NAME=SCORMScopeAI-scorm-content  # Optional, defaults to this value
 
 # Azure OpenAI Configuration
 AZURE_OPENAI_ENDPOINT=https://your-openai.openai.azure.com/

@@ -28,7 +28,7 @@ class IndexerOrchestrator:
         # Azure Storage settings
         self.blob_conn_str = os.getenv("BLOB_CONN_STR")
         self.container_name = os.getenv("INPUT_CONTAINER")
-        self.index_name = os.getenv("AZURE_SEARCH_INDEX_NAME", "suncor-scorm-content")
+        self.index_name = os.getenv("AZURE_SEARCH_INDEX_NAME", "SCORMScopeAI-scorm-content")
         
         if not all([self.blob_conn_str, self.container_name]):
             raise ValueError("Missing required environment variables for blob storage")
@@ -311,7 +311,7 @@ def main():
     parser = argparse.ArgumentParser(description='Orchestrate all SCORM content indexers')
     parser.add_argument('--skip', nargs='+', choices=['text', 'pdf', 'image', 'audio', 'video'],
                        help='Skip specific indexer types')
-    parser.add_argument('--index-name', type=str, default="suncor-scorm-content",
+    parser.add_argument('--index-name', type=str, default="SCORMScopeAI-scorm-content",
                        help='Name of the search index')
     
     args = parser.parse_args()

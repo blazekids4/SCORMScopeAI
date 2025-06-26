@@ -15,7 +15,7 @@ Based on the search results provided, here are five unique questions you can ask
 3. **Incident Investigation Package (Source 3)**:
    - How does the use of vectorshape and textdata in SCORM packages enhance the learning experience for incident investigation training? [Source 3]
 
-4. **Suncor Incident Investigation Package (Source 5)**:
+4. **SCORMScopeAI Incident Investigation Package (Source 5)**:
    - What role does interactive content, such as scroll areas and vector shapes, play in engaging learners during incident investigation training? [Source 5]
 
 5. **General SCORM Package Design**:
@@ -41,7 +41,7 @@ Based on the search results provided, here are five unique questions you can ask
 
 2. **From "Incident Investigation Skilled – Part 2 | Assessment"**:
 
-   - How does the corporate branding, such as the Suncor logo, influence the perception of the training module's credibility and authority? [Source 2]
+   - How does the corporate branding, such as the SCORMScopeAI logo, influence the perception of the training module's credibility and authority? [Source 2]
 
 3. **From "Incident Investigation Fundamentals-Part 2 | Assessment"**:
 
@@ -74,13 +74,13 @@ Based on the search results, here are five unique questions you can ask about th
 
 1. **From Source 1 (Incidentinvestig 7004):**
 
-   - What are the key aspects of Suncor incident investigations that are emphasized in this audio content, and how can they be applied to improve safety compliance? [Source 1]
+   - What are the key aspects of SCORMScopeAI incident investigations that are emphasized in this audio content, and how can they be applied to improve safety compliance? [Source 1]
 
 2. **From Source 2 (Incidentinvestig 7182):**
 
    - How does the assessment process described in the audio ensure that learners have adequately understood the incident investigation procedures? [Source 2]
 
-3. **From Source 3 (Suncorincidentin 6986):**
+3. **From Source 3 (SCORMScopeAIincidentin 6986):**
 
    - What feedback mechanisms are mentioned in the audio for learners who are undergoing the incident investigation assessment, and how do they contribute to learning outcomes? [Source 3]
 
@@ -132,7 +132,7 @@ python llm_search_local.py "find me 5 unique questions I can ask of the video co
    - "In the warehouse scenario, what are the challenges Dave might face in identifying the right set of evidence immediately after a serious incident occurs?"
    - This question encourages learners to think critically about the process of evidence gathering and the potential obstacles in incident investigation.
 
-2. **Suncor_AOSBC_2024_EN_SCORM_20231030 (Source 2)**:
+2. **SCORMScopeAI_AOSBC_2024_EN_SCORM_20231030 (Source 2)**:
 
    - "How can the 'Acting with Integrity' page assist employees in understanding and applying the company's code of conduct in their daily work?"
    - This question focuses on the resources available to employees for understanding company policies and making ethical decisions.
@@ -147,7 +147,7 @@ python llm_search_local.py "find me 5 unique questions I can ask of the video co
    - "What cultural and entertainment elements are showcased in Kenny Cypress's alligator wrestling show, and how do they contribute to the visitor experience at the Miccosukee Indian Village?"
    - This question explores cultural tourism and entertainment, encouraging learners to consider the broader impact of such events.
 
-5. **Suncor_ASoBC2024_FR_SCORM_20231205 (Source 5)**:
+5. **SCORMScopeAI_ASoBC2024_FR_SCORM_20231205 (Source 5)**:
    - "How does the document titled 'La façon dont nous menons nos affaires' serve as a guide for making informed decisions in professional activities?"
    - This question prompts learners to understand how company documentation can guide decision-making processes.
 

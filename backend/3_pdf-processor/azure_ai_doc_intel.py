@@ -33,7 +33,7 @@ logging.getLogger("azure.core.pipeline.policies.http_logging_policy").setLevel(l
 # ──────────── Load .env & Azure best practice ─────────────────
 # Look for .env file in multiple locations
 current_dir = Path(__file__).parent
-project_root = current_dir.parent.parent.parent  # Go up to suncor directory
+project_root = current_dir.parent.parent.parent  # Go up to SCORMScopeAI directory
 
 # Try to load from project root first, then current directory
 env_path = project_root / '.env'

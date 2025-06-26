@@ -6,7 +6,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Suncor SCORM Training Assistant",
+  title: "SCORMScopeAI SCORM Training Assistant",
   description:
     "AI-powered chatbot for querying and analyzing SCORM training packages",
 

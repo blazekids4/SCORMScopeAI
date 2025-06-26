@@ -45,7 +45,7 @@ class ScormSearchIndexCreator:
         """Initialize the index creator with Azure credentials"""
         self.endpoint = os.getenv("AZURE_SEARCH_ENDPOINT")
         self.key = os.getenv("AZURE_SEARCH_KEY")
-        self.index_name = os.getenv("SEARCH_INDEX_NAME", "suncor-scorm-content")
+        self.index_name = os.getenv("SEARCH_INDEX_NAME", "SCORMScopeAI-scorm-content")
         
         if not self.endpoint or not self.key:
             raise ValueError("AZURE_SEARCH_ENDPOINT and AZURE_SEARCH_KEY must be set")

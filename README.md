@@ -1,8 +1,8 @@
-# Suncor SCORM Training Search Platform
+# SCORMScopeAI Training Search Platform
 
 ## Overview
 
-The Suncor SCORM Training Search Platform is an enterprise-grade solution that transforms how HR professionals and employees access training materials. By leveraging Azure AI services, this platform processes hundreds of SCORM training packages and makes them instantly searchable through a modern web interface. Users can find relevant training content using natural language queries, eliminating the need to manually browse through complex folder structures or remember specific module names.
+The SCORMScopeAI Training Search Platform is an enterprise-grade solution that transforms how HR professionals and employees access training materials. By leveraging Azure AI services, this platform processes hundreds of SCORM training packages and makes them instantly searchable through a modern web interface. Users can find relevant training content using natural language queries, eliminating the need to manually browse through complex folder structures or remember specific module names.
 
 ## Business Value
 
@@ -78,7 +78,7 @@ The Suncor SCORM Training Search Platform is an enterprise-grade solution that t
 ## Project Structure
 
 ```
-suncor/
+SCORMScopeAI/
 ├── backend/
 │   ├── 1_extractor/          # SCORM package extraction
 │   ├── 2_text-processor/     # HTML/XML processing
@@ -112,14 +112,7 @@ suncor/
 
 ### Backend Setup
 
-1. Clone the repository:
-
-```bash
-git clone https://github.com/suncor/scorm-search.git
-cd suncor
-```
-
-2. Set up Python environment:
+1. Set up Python environment:
 
 ```bash
 cd backend
@@ -128,7 +121,7 @@ venv\Scripts\activate  # On Windows
 pip install -r requirements.txt
 ```
 
-3. Configure environment variables:
+2. Configure environment variables:
 
 ```bash
 # Copy the example environment file
@@ -136,7 +129,7 @@ copy .env.example .env
 # Edit .env with your Azure credentials
 ```
 
-4. Process SCORM packages:
+3. Process SCORM packages:
 
 ```bash
 # Extract SCORM packages
@@ -150,7 +143,7 @@ cd ../3_pdf-processor && python azure_ai_doc_intel.py --all
 cd ../7_azure-ai-index && python scorm_indexer.py
 ```
 
-5. Start the API server:
+4. Start the API server:
 
 ```bash
 cd ..
@@ -208,11 +201,11 @@ Both frontend and backend include Dockerfiles for containerized deployment:
 ```bash
 # Build backend
 cd backend
-docker build -t suncor-backend .
+docker build -t SCORMScopeAI-backend .
 
 # Build frontend
 cd frontend
-docker build -t suncor-frontend .
+docker build -t SCORMScopeAI-frontend .
 ```
 
 ## Usage Examples
@@ -276,9 +269,9 @@ For support and questions:
 
 ## License
 
-Copyright © 2025 Suncor Energy Inc. All rights reserved.
+Copyright © 2025 SCORMScopeAI. All rights reserved.
 
-This software is proprietary and confidential to Suncor Energy Inc.
+This software is proprietary and confidential to SCORMScopeAI
 
 ## Acknowledgments
 

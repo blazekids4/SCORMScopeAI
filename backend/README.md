@@ -48,7 +48,7 @@ The pipeline consists of several specialized processors:
 ```env
 # Azure Storage
 BLOB_CONN_STR=your_blob_connection_string
-INPUT_CONTAINER=suncor
+INPUT_CONTAINER=SCORMScopeAI 
 OUTPUT_PREFIX=scorm-output
 
 # Azure AI Services
@@ -64,7 +64,7 @@ AZURE_OPENAI_EMBEDDING_DEPLOYMENT=text-embedding-ada-002
 # Azure Search
 AZURE_SEARCH_ENDPOINT=https://your-search.search.windows.net
 AZURE_SEARCH_KEY=your_search_key
-SEARCH_INDEX_NAME=suncor-scorm-content
+SEARCH_INDEX_NAME=SCORMScopeAI -scorm-content
 
 # Azure Video Indexer (if using)
 VIDEO_INDEXER_ACCOUNT_ID=your_account_id
@@ -273,4 +273,4 @@ For issues or questions:
 
 ## License
 
-This project is proprietary to Suncor. All rights reserved.
+This project is proprietary to SCORMScopeAI . All rights reserved.

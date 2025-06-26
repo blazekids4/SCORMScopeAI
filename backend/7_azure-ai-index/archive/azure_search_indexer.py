@@ -53,7 +53,7 @@ INPUT_CONTAINER = os.getenv("INPUT_CONTAINER")
 # Azure AI Search configuration
 SEARCH_ENDPOINT = os.getenv("AZURE_SEARCH_ENDPOINT")
 SEARCH_KEY = os.getenv("AZURE_SEARCH_KEY")
-SEARCH_INDEX_NAME = os.getenv("SEARCH_INDEX_NAME", "suncor-scorm-content")
+SEARCH_INDEX_NAME = os.getenv("SEARCH_INDEX_NAME", "SCORMScopeAI-scorm-content")
 
 # Azure OpenAI configuration for embeddings
 AZURE_OPENAI_ENDPOINT = os.getenv("AZURE_OPENAI_ENDPOINT")

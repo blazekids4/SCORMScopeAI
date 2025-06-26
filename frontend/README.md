@@ -1,4 +1,4 @@
-# SCORM Search Interface - Frontend
+# SCORMScopeAI  Search Interface - Frontend
 
 ## Summary
 
@@ -214,7 +214,7 @@ The application uses shadcn/ui components for consistency:
 
 Tailwind CSS configuration includes:
 
-- Custom color palette matching Suncor branding
+- Custom color palette matching SCORMScopeAI  branding
 - Responsive breakpoints for mobile/tablet/desktop
 - Dark mode support (if enabled)
 - Custom animations for smooth interactions
@@ -323,4 +323,4 @@ DEBUG=* pnpm dev
 
 ## License
 
-This project is proprietary to Suncor. All rights reserved.
+This project is proprietary to SCORMScopeAI . All rights reserved.

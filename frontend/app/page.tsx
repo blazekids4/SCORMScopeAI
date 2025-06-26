@@ -22,7 +22,7 @@ type Message = {
   content: string;
 };
 
-export default function SuncorSCORMChatbot() {
+export default function SCORMScopeAISCORMChatbot() {
   const [messages, setMessages] = useState<Message[]>([]);
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
@@ -118,8 +118,8 @@ export default function SuncorSCORMChatbot() {
         <div className="flex items-center justify-center mb-8">
           <div className="bg-white rounded-lg p-4 shadow-lg">
             <Image
-              src="/suncor-logo.jpg"
-              alt="Suncor Logo"
+              src="/SCORMScopeAI-logo.jpg"
+              alt="SCORMScopeAI Logo"
               width={75}
               height={75}
               className="object-contain"
@@ -252,7 +252,7 @@ export default function SuncorSCORMChatbot() {
         {/* Footer */}
         <div className="text-center mt-4 text-white/80">
           <p className="text-sm">
-            Powered by Suncor's AI-Enhanced Training Platform
+            Powered by SCORMScopeAI's AI-Enhanced Training Platform
           </p>
         </div>
       </div>

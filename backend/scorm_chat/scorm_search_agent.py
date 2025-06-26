@@ -31,7 +31,7 @@ for var in (
     if not os.getenv(var):
         raise RuntimeError(f"Missing required env var: {var}")
 
-COLLECTION_NAME = "suncor-scorm-content"
+COLLECTION_NAME = "SCORMScopeAI-scorm-content"
 
 # Use the better deployment (assuming deployment 2 is better)
 chat_completion_service = AzureChatCompletion(
@@ -337,7 +337,7 @@ async def scorm_agent_multi_strategy(
 # Enhanced Response Synthesis
 # --------------------------------------------------------------------------
 ENHANCED_SUMMARY_AGENT_INSTRUCTIONS = """
-You are SCORM, Suncor's friendly assistant, helping search, summarize and analyze SCORM Files.
+You are SCORM, SCORMScopeAI's friendly assistant, helping search, summarize and analyze SCORM Files.
 
 Based on the search results provided, create a comprehensive and well-structured response that:
 

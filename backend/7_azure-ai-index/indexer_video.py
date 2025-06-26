@@ -25,7 +25,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 class VideoTranscriptIndexer:
-    def __init__(self, index_name: str = "suncor-scorm-content"):
+    def __init__(self, index_name: str = "SCORMScopeAI-scorm-content"):
         """Initialize the video transcript indexer"""
         # Azure Storage settings
         self.blob_conn_str = os.getenv("BLOB_CONN_STR")
@@ -424,7 +424,7 @@ def main():
     import argparse
     
     parser = argparse.ArgumentParser(description='Index video transcripts to Azure AI Search')
-    parser.add_argument('--index-name', type=str, default="suncor-scorm-content",
+    parser.add_argument('--index-name', type=str, default="SCORMScopeAI-scorm-content",
                        help='Name of the search index')
     parser.add_argument('--verbose', action='store_true',
                        help='Enable verbose logging')
