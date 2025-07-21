@@ -4,6 +4,10 @@
 
 The SCORMScopeAI Training Search Platform is an enterprise-grade solution that transforms how HR professionals and employees access training materials. By leveraging Azure AI services, this platform processes hundreds of SCORM training packages and makes them instantly searchable through a modern web interface. Users can find relevant training content using natural language queries, eliminating the need to manually browse through complex folder structures or remember specific module names.
 
+## UI
+
+![alt text](image.png)
+
 ## Business Value
 
 ### Current Challenges
