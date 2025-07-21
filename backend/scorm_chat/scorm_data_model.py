@@ -1,32 +1,23 @@
-from typing import Annotated
+from typing import Optional
 from pydantic import BaseModel
 
-from semantic_kernel.data import (
-    VectorStoreRecordDataField,
-    VectorStoreRecordKeyField,
-    VectorStoreRecordVectorField,
-    vectorstoremodel,
-)
-
-@vectorstoremodel
 class ScormExtractSampleClass(BaseModel):
+    """Data model for SCORM content extraction"""
+    
     # key field in your index - matches actual index schema
-    id: Annotated[str, VectorStoreRecordKeyField]
+    id: str
     # optional parent - matches actual index field name (camelCase)
-    packageId: Annotated[str | None, VectorStoreRecordDataField()] = None
+    packageId: Optional[str] = None
     # the text content to search over - matches actual index field name
-    content: Annotated[
-        str,
-        VectorStoreRecordDataField(is_full_text_searchable=True),
-    ]
+    content: str
     # optional title - matches actual index field name (camelCase)
-    packageTitle: Annotated[str | None, VectorStoreRecordDataField()] = None
-    # your vector field must match the actual vector field name in the index
-    contentVector: Annotated[
-        list[float] | None,
-        VectorStoreRecordVectorField(
-            dimensions=1536,
-            vector_name="contentVector",
-            vector_search_profile="vector-profile",
-        ),
-    ] = None
+    packageTitle: Optional[str] = None
+    # content type for filtering
+    contentType: Optional[str] = None
+    # file path information
+    filePath: Optional[str] = None
+    # chunk information
+    chunkIndex: Optional[int] = None
+    totalChunks: Optional[int] = None
+    # vector field (as list of floats)
+    contentVector: Optional[list[float]] = None
