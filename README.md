@@ -6,7 +6,7 @@ The SCORMScopeAI Training Search Platform is an enterprise-grade solution that t
 
 ## UI
 
-![alt text](image.png)
+![alt text](ui.png)
 
 ## Business Value
 
